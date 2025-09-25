@@ -1,0 +1,38 @@
+{
+  "settings": {
+    "title": "System Settings",
+    "subtitle": "Configure greeting messages, module settings, and system holidays",
+    "language": {
+      "title": "Language & Localization",
+      "label": "Application Language",
+      "description": "Select your preferred language for the application interface. Changes will take effect immediately.",
+      "saved": "Your language preference will be saved and applied automatically on future visits."
+    },
+    "greeting": {
+      "title": "Greeting Message",
+      "description": "Configure welcome messages and notifications for residents"
+    },
+    "modules": {
+      "title": "Module Settings", 
+      "description": "Enable/disable modules and configure system-wide settings"
+    },
+    "holidays": {
+      "title": "Work & Public Holidays",
+      "description": "Manage holiday calendar and working day schedules"
+    }
+  },
+  "languages": {
+    "english": "English",
+    "french": "French", 
+    "tamil": "Tamil",
+    "chinese": "Chinese",
+    "malay": "Malay"
+  },
+  "common": {
+    "language": "Language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "success": "Success",
+    "error": "Error"
+  }
+}

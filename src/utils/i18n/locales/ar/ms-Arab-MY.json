@@ -1,0 +1,140 @@
+{
+  "dashboard": {
+    "pageTitle": "لوحة القيادة",
+    "welcomeBanner": {
+      "lastUpdated": "آخر تحديث",
+      "today": "اليوم",
+      "totalUnits": "إجمالي الوحدات",
+      "occupancyRate": "معدل الإشغال",
+      "activationRate": "معدل التفعيل",
+      "defaulters": "المتخلفون عن السداد"
+    },
+    "systemOverview": {
+      "title": "إعدادات النظام",
+      "building": {
+        "title": "المبنى",
+        "description": "استكمال الملف الشخصي"
+      },
+      "developer": {
+        "title": "المطور",
+        "description": "المفاتيح المعلقة"
+      },
+      "management": {
+        "title": "الإدارة",
+        "description": "الموافقات المعلقة"
+      },
+      "facility": {
+        "title": "المرافق",
+        "description": "معدل الاستخدام"
+      },
+      "event": {
+        "title": "الحدث",
+        "description": "الأحداث القادمة"
+      },
+      "emergency": {
+        "title": "حالة الطوارئ",
+        "description": "حالة النداء"
+      },
+      "community": {
+        "title": "المجتمع",
+        "description": "التعليقات النشطة"
+      },
+      "role": {
+        "title": "الدور",
+        "description": "الأدوار النشطة"
+      },
+      "reports": {
+        "title": "التقارير",
+        "description": "التقارير الشهرية"
+      },
+      "settings": {
+        "title": "الإعدادات",
+        "description": "التكوين"
+      }
+    }
+  },
+  "building": "مبنى",
+  "buildingManagement": "إدارة المبنى",
+  "site": "موقع",
+  "block": "كتلة",
+  "unit": "وحدة",
+  "zone": "منطقة",
+  "resident": "مقيم",
+  "developer": "مطور",
+  "keyCollection": "جمع المفاتيح",
+  "defectManagement": "إدارة العيوب",
+  "developerAppointment": "موعد المطور",
+  "management": "إدارة",
+  "e-info": "معلومات إلكترونية",
+  "e-document": "وثيقة إلكترونية",
+  "e-contact": "جهة اتصال إلكترونية",
+  "e-form": "نموذج إلكتروني",
+  "e-polling": "استطلاع إلكتروني",
+  "facility": "مرفق",
+  "manageFacility": "إدارة المرافق",
+  "bookings": "حجوزات",
+  "event": "حدث",
+  "emergency": "حالة طوارئ",
+  "emergencyManagement": "إدارة الطوارئ",
+  "rollCall": "نداء",
+  "emergencyEventHistory": "تاريخ أحداث الطوارئ",
+  "panicButton": "زر الطوارئ",
+  "community": "مجتمع",
+  "communityManagement": "إدارة المجتمع",
+  "feedback/inquiry": "ملاحظات / استفسار",
+  "discussion": "مناقشة",
+  "role": "دور",
+  "roleManagement": "إدارة الأدوار",
+  "admin": "مدير",
+  "security": "أمن",
+  "committee": "لجنة",
+  "reports": "تقارير",
+  "reportsAnalytics": "تحليلات التقارير",
+  "generalReports": "تقارير عامة",
+  "auditTrail": "سجل التدقيق",
+  "securityCallLogs": "سجلات مكالمات الأمن",
+  "settings": "إعدادات",
+  "systemSettings": {
+    "title": "إعدادات النظام",
+    "description": "تكوين رسائل الترحيب، إعدادات الوحدة، وعطلات النظام",
+    "greetingMessage": {
+      "title": "رسالة ترحيب",
+      "description": "تكوين رسائل الترحيب والإشعارات للمقيمين"
+    },
+    "moduleSettings": {
+      "title": "إعدادات الوحدة",
+      "description": "تمكين/تعطيل الوحدات وتكوين الإعدادات على مستوى النظام"
+    },
+    "workAndPublicHolidays": {
+      "title": "أيام العمل والعطلات الرسمية",
+      "description": "إدارة تقويم العطلات وجداول أيام العمل"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "اللغة والتوطين",
+        "subTitle": "لغة التطبيق",
+        "description": "اختر لغتك المفضلة لواجهة التطبيق. ستُطبّق التغييرات فورًا.",
+        "message": "سيتم حفظ تفضيلات اللغة الخاصة بك وتطبيقها تلقائيًا في الزيارات المستقبلية."
+      }
+    }
+  },
+  "greetingMessage": "رسالة ترحيب",
+  "moduleSettings": "إعدادات الوحدة",
+  "work&publicHolidays": "أيام العمل والعطلات الرسمية",
+  "e-billing": "الفواتير الإلكترونية",
+  "tenants": "مستأجرون",
+  "visitors": "زوار",
+  "accessControl": "التحكم في الوصول",
+  "maintenance": "صيانة",
+  "commercial": "تجاري",
+  "parking": "موقف",
+  "library": "مكتبة",
+  "hrServices": "خدمات الموارد البشرية",
+  "analytics": "تحليلات",
+  "adminPortal": "بوابة الإدارة",
+
+  "welcomeMessage": "مرحبًا بك في React و react-i18next",
+  "notificationMessage_one": "لديك {{count}} إشعارًا جديدًا",
+  "notificationMessage_other": "لديك {{count}} إشعارات جديدة",
+  "welcomeUserMessage": "مرحبًا بك، <1>user</1>!"
+}

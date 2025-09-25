@@ -1,0 +1,71 @@
+name: Test Deployment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: self-hosted
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Build application
+      run: npm run build
+      
+    - name: Deploy to external server
+      uses: appleboy/ssh-action@v1.0.3
+      with:
+        host: ${{ secrets.HOST }}
+        username: ${{ secrets.USERNAME }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        port: ${{ secrets.PORT || 22 }}
+        script: |
+          # Create backup of current deployment
+          mkdir -p /tmp/pmv2-web-backup
+          cp -r /var/www/html/pmv2-web/* /tmp/pmv2-web-backup/ 2>/dev/null || true
+          
+          # Clear destination directory
+          rm -rf /var/www/html/pmv2-web/*
+          
+    - name: Copy build files to server
+      uses: appleboy/scp-action@v0.1.7
+      with:
+        host: ${{ secrets.HOST }}
+        username: ${{ secrets.USERNAME }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        port: ${{ secrets.PORT || 22 }}
+        source: "dist/*"  # Changed from "build/*" to "dist/*"
+        target: "/var/www/html/pmv2-web/"
+        strip_components: 1
+        
+    - name: Set permissions on server
+      uses: appleboy/ssh-action@v1.0.3
+      with:
+        host: ${{ secrets.HOST }}
+        username: ${{ secrets.USERNAME }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        port: ${{ secrets.PORT || 22 }}
+        script: |
+          # Set proper permissions
+          chown -R www-data:www-data /var/www/html/pmv2-web 2>/dev/null || true
+          chmod -R 755 /var/www/html/pmv2-web
+          
+          # Verify deployment
+          if [ -d "/var/www/html/pmv2-web" ] && [ "$(ls -A /var/www/html/pmv2-web)" ]; then
+            echo "✅ Deployment successful"
+            ls -la /var/www/html/pmv2-web
+          else
+            echo "❌ Deployment failed"
+            exit 1
+          fi

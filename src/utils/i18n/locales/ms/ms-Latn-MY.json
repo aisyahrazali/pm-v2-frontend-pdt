@@ -1,0 +1,140 @@
+{
+  "dashboard": {
+    "pageTitle": "Papan pemuka",
+    "welcomeBanner": {
+      "lastUpdated": "Dikemas kini terakhir",
+      "today": "Hari ini",
+      "totalUnits": "Jumlah Unit",
+      "occupancyRate": "Kadar Penghunian",
+      "activationRate": "Kadar Pengaktifan",
+      "defaulters": "Penghutang"
+    },
+    "systemOverview": {
+      "title": "Tetapan Sistem",
+      "building": {
+        "title": "Binaan",
+        "description": "Siap Profil"
+      },
+      "developer": {
+        "title": "Pemaju",
+        "description": "Kunci Tertunda"
+      },
+      "management": {
+        "title": "Pengurusan",
+        "description": "Kelulusan Tertunda"
+      },
+      "facility": {
+        "title": "Kemudahan",
+        "description": "Kadar Penggunaan"
+      },
+      "event": {
+        "title": "Acara",
+        "description": "Acara Akan Datang"
+      },
+      "emergency": {
+        "title": "Kecemasan",
+        "description": "Status Panggilan"
+      },
+      "community": {
+        "title": "Komuniti",
+        "description": "Maklum Balas Aktif"
+      },
+      "role": {
+        "title": "Peranan",
+        "description": "Peranan Aktif"
+      },
+      "reports": {
+        "title": "Laporan",
+        "description": "Laporan Bulanan"
+      },
+      "settings": {
+        "title": "Tetapan",
+        "description": "Konfigurasi"
+      }
+    }
+  },
+  "building": "Binaan",
+  "buildingManagement": "Pengurusan Binaan",
+  "site": "Tapak",
+  "block": "Blok",
+  "unit": "Unit",
+  "zone": "Zon",
+  "resident": "Penduduk",
+  "developer": "Pemaju",
+  "keyCollection": "Pengumpulan Kunci",
+  "defectManagement": "Pengurusan Kecacatan",
+  "developerAppointment": "Janji Temu Pemaju",
+  "management": "Pengurusan",
+  "e-info": "E-Info",
+  "e-document": "E-Document",
+  "e-contact": "E-Contact",
+  "e-form": "E-Form",
+  "e-polling": "E-Polling",
+  "facility": "Kemudahan",
+  "manageFacility": "Pengurusan Kemudahan",
+  "bookings": "Tempahan",
+  "event": "Acara",
+  "emergency": "Kecemasan",
+  "emergencyManagement": "Pengurusan Kecemasan",
+  "rollCall": "Panggilan",
+  "emergencyEventHistory": "Sejarah Acara Kecemasan",
+  "panicButton": "Butang Panik",
+  "community": "Komuniti",
+  "communityManagement": "Pengurusan Komuniti",
+  "feedback/inquiry": "Maklum Balas / Pertanyaan",
+  "discussion": "Perbincangan",
+  "role": "Peranan",
+  "roleManagement": "Pengurusan Peranan",
+  "admin": "Pentadbir",
+  "security": "Keselamatan",
+  "committee": "Jawatankuasa",
+  "reports": "Laporan",
+  "reportsAnalytics": "Analitik Laporan",
+  "generalReports": "Laporan Umum",
+  "auditTrail": "Jejak d'Audit",
+  "securityCallLogs": "Jurnal Panggilan Keselamatan",
+  "settings": "Tetapan",
+  "systemSettings": {
+    "title": "Sistem Tetapan",
+    "description": "Konfigurasikan mesej sambutan, tetapan modul, dan cuti umum sistem",
+    "greetingMessage": {
+      "title": "Mesej Sambutan",
+      "description": "Konfigurasikan mesej sambutan dan notifikasi untuk penduduk"
+    },
+    "moduleSettings": {
+      "title": "Tetapan Modul",
+      "description": "Aktifkan/nonaktifkan modul dan konfigurasikan tetapan sistem secara keseluruhan"
+    },
+    "workAndPublicHolidays": {
+      "title": "Hari Kerja & Cuti Umum",
+      "description": "Uruskan kalendar cuti dan jadual hari kerja"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "Bahasa dan Penyetempatan",
+        "subTitle": "Bahasa Aplikasi",
+        "description": "Pilih bahasa pilihan anda untuk antara muka aplikasi. Perubahan akan berkuatkuasa serta-merta.",
+        "message": "Pilihan bahasa anda akan disimpan dan digunakan secara automatik pada lawatan akan datang."
+      }
+    }
+  },
+  "greetingMessage": "Selamat Datang",
+  "moduleSettings": "Tetapan Modul",
+  "work&publicHolidays": "Hari Bekerja & Cuti Umum",
+  "e-billing": "E-Billing",
+  "tenants": "Penyewa",
+  "visitors": "Pelawat",
+  "accessControl": "Pengawalan Akses",
+  "maintenance": "Penyelenggaraan",
+  "commercial": "Komersial",
+  "parking": "Tempat Letak Kereta",
+  "library": "Perpustakaan",
+  "hrServices": "Perkhidmatan Sumber Manusia",
+  "analytics": "Analitik",
+  "adminPortal": "Portal Pentadbir",
+
+  "welcomeMessage": "Selamat Datang ke React dan react-i18next",
+  "notificationMessage_one": "Anda mempunyai {{count}} notifikasi baru",
+  "notificationMessage_other": "Anda mempunyai {{count}} notifikasi baru",
+  "welcomeUserMessage": "Selamat Datang, <1>user</1>!"
+}

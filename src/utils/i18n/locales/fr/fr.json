@@ -1,0 +1,140 @@
+{
+  "dashboard": {
+    "pageTitle": "Tableau de bord",
+    "welcomeBanner": {
+      "lastUpdated": "Dernière mise à jour",
+      "today": "Aujourd'hui",
+      "totalUnits": "Total des unités",
+      "occupancyRate": "Taux d'occupation",
+      "activationRate": "Taux d'activation",
+      "defaulters": "Défaut de paiement"
+    },
+    "systemOverview": {
+      "title": "Paramètres du système",
+      "building": {
+        "title": "Bâtiment",
+        "description": "Complétion du profil"
+      },
+      "developer": {
+        "title": "Développeur",
+        "description": "Clés en attente"
+      },
+      "management": {
+        "title": "Gestion",
+        "description": "Approbations en attente"
+      },
+      "facility": {
+        "title": "Établissement",
+        "description": "Taux d'utilisation"
+      },
+      "event": {
+        "title": "Événement",
+        "description": "Événements à venir"
+      },
+      "emergency": {
+        "title": "Urgence",
+        "description": "État de l'appel"
+      },
+      "community": {
+        "title": "Communauté",
+        "description": "Retour d'information actif"
+      },
+      "role": {
+        "title": "Rôle",
+        "description": "Rôles actifs"
+      },
+      "reports": {
+        "title": "Rapports",
+        "description": "Rapports mensuels"
+      },
+      "settings": {
+        "title": "Paramètres",
+        "description": "Configuration"
+      }
+    }
+  },
+  "building": "Bâtiment",
+  "buildingManagement": "Gestion du bâtiment",
+  "site": "Site",
+  "block": "Bloc",
+  "unit": "Unité",
+  "zone": "Zone",
+  "resident": "Résident",
+  "developer": "Développeur",
+  "keyCollection": "Collecte de clés",
+  "defectManagement": "Gestion des défauts",
+  "developerAppointment": "Rendez-vous développeur",
+  "management": "Gestion",
+  "e-info": "E-info",
+  "e-document": "E-document",
+  "e-contact": "E-contact",
+  "e-form": "E-form",
+  "e-polling": "E-polling",
+  "facility": "Établissement",
+  "manageFacility": "Gérer l'établissement",
+  "bookings": "Réservations",
+  "event": "Événement",
+  "emergency": "Urgence",
+  "emergencyManagement": "Gestion des urgences",
+  "rollCall": "Appel",
+  "emergencyEventHistory": "Historique des événements d'urgence",
+  "panicButton": "Bouton de panique",
+  "community": "Communauté",
+  "communityManagement": "Gestion de la communauté",
+  "feedback/inquiry": "Retour d'information / Demande",
+  "discussion": "Discussion",
+  "role": "Rôle",
+  "roleManagement": "Gestion des rôles",
+  "admin": "Administrateur",
+  "security": "Sécurité",
+  "committee": "Comité",
+  "reports": "Rapports",
+  "reportsAnalytics": "Analytique des rapports",
+  "generalReports": "Rapports généraux",
+  "auditTrail": "Journal d'audit",
+  "securityCallLogs": "Journal des appels de sécurité",
+  "settings": "Paramètres",
+  "systemSettings": {
+    "title": "Système de paramètres",
+    "description": "Configurer les messages de bienvenue, les paramètres des modules et les jours fériés du système",
+    "greetingMessage": {
+      "title": "Message de bienvenue",
+      "description": "Configurer les messages de bienvenue et les notifications pour les résidents"
+    },
+    "moduleSettings": {
+      "title": "Paramètres du module",
+      "description": "Activer/désactiver les modules et configurer les paramètres à l'échelle du système"
+    },
+    "workAndPublicHolidays": {
+      "title": "Jours de travail et jours fériés",
+      "description": "Gérer le calendrier des jours fériés et les horaires de travail"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "Langue et localisation",
+        "subTitle": "Langue de l'application",
+        "description": "Sélectionnez votre langue préférée pour l'interface de l'application. Les modifications prendront effet immédiatement.",
+        "message": "Votre préférence linguistique sera enregistrée et appliquée automatiquement lors de vos prochaines visites."
+      }
+    }
+  },
+  "greetingMessage": "Message de bienvenue",
+  "moduleSettings": "Paramètres du module",
+  "work&publicHolidays": "Jours de travail et jours fériés",
+  "e-billing": "E-facturation",
+  "tenants": "Locataires",
+  "visitors": "Visiteurs",
+  "accessControl": "Contrôle d'accès",
+  "maintenance": "Maintenance",
+  "commercial": "Commercial",
+  "parking": "Stationnement",
+  "library": "Bibliothèque",
+  "hrServices": "Services RH",
+  "analytics": "Analytique",
+  "adminPortal": "Portail administrateur",
+
+  "welcomeMessage": "Bienvenue à React et react-i18next",
+  "notificationMessage_one": "Vous avez {{count}} nouvelle notification",
+  "notificationMessage_other": "Vous avez {{count}} nouvelles notifications",
+  "welcomeUserMessage": "Bienvenue, <1>user</1>!"
+}

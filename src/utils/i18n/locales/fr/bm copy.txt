@@ -1,0 +1,63 @@
+{
+  "dashboard": 
+  "building": "
+  "buildingManagement": "
+  "site": "
+  "block": "
+  "unit": ",
+  "zone": "
+  "resident": "
+  "developer": "
+  "keyCollection": "
+  "defectManagement": "
+  "developerAppointment": "
+  "management": "
+  "e-info": "
+  "e-document": "
+  "e-contact": "
+  "e-form": "
+  "e-polling": "
+  "facility": "
+  "manageFacility": ""
+  "bookings": "
+  "event": "
+  "emergency": "
+  "emergencyManagement": "
+  "rollCall": "
+  "emergencyEventHistory": "
+  "panicButton": "
+  "community": "
+  "communityManagement": "
+  "feedback/inquiry": "
+  "discussion": "
+  "role": "
+  "roleManagement": "
+  "admin": 
+  "security": 
+  "committee": 
+  "reports": 
+  "reportsAnalytics": 
+  "generalReports":
+  "auditTrail": 
+  "securityCallLogs": 
+  "settings": 
+  "systemSettings"
+  "greetingMessage": 
+  "moduleSettings": 
+  "work&publicHolidays": 
+  "e-billing": 
+  "tenants": 
+  "visitors": 
+  "accessControl":
+  "maintenance":
+  "commercial": 
+  "parking": 
+  "library": 
+  "hrServices": 
+  "analytics":
+
+  "welcomeMessage": "Bienvenue à React et react-i18next",
+  "notificationMessage_one": "Vous avez {{count}} nouvelle notification",
+  "notificationMessage_other": "Vous avez {{count}} nouvelles notifications",
+  "welcomeUserMessage": "Bienvenue, <1>user</1>!"
+}

@@ -1,0 +1,16 @@
+{
+    "name": "tira/pm-v2-web",
+    "description": "none",
+    "autoload": {
+        "psr-4": {
+            "Tira\\PmV2Web\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "athirah yahya",
+            "email": "athirah.901021@gmail.com"
+        }
+    ],
+    "require": {}
+}

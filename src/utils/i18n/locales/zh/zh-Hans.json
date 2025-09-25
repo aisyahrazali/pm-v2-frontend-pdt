@@ -1,0 +1,140 @@
+{
+  "dashboard": {
+    "pageTitle": "仪表盘",
+    "welcomeBanner": {
+      "lastUpdated": "最后更新",
+      "today": "今天",
+      "totalUnits": "总单元",
+      "occupancyRate": "入住率",
+      "activationRate": "激活率",
+      "defaulters": "违约者"
+    },
+    "systemOverview": {
+      "title": "系统设置",
+      "building": {
+        "title": "建筑",
+        "description": "个人资料完成"
+      },
+      "developer": {
+        "title": "开发者",
+        "description": "待处理的密钥"
+      },
+      "management": {
+        "title": "管理",
+        "description": "待处理的批准"
+      },
+      "facility": {
+        "title": "设施",
+        "description": "利用率"
+      },
+      "event": {
+        "title": "事件",
+        "description": "即将发生的事件"
+      },
+      "emergency": {
+        "title": "紧急情况",
+        "description": "点名状态"
+      },
+      "community": {
+        "title": "社区",
+        "description": "积极反馈"
+      },
+      "role": {
+        "title": "角色",
+        "description": "活跃角色"
+      },
+      "reports": {
+        "title": "报告",
+        "description": "月度报告"
+      },
+      "settings": {
+        "title": "设置",
+        "description": "配置"
+      }
+    }
+  },
+  "building": "建筑",
+  "buildingManagement": "建筑管理",
+  "site": "站点",
+  "block": "区块",
+  "unit": "单元",
+  "zone": "区域",
+  "resident": "居民",
+  "developer": "开发者",
+  "keyCollection": "钥匙收集",
+  "defectManagement": "缺陷管理",
+  "developerAppointment": "开发者预约",
+  "management": "管理",
+  "e-info": "电子信息",
+  "e-document": "电子文档",
+  "e-contact": "电子联系方式",
+  "e-form": "电子表单",
+  "e-polling": "电子投票",
+  "facility": "设施",
+  "manageFacility": "管理设施",
+  "bookings": "预订",
+  "event": "事件",
+  "emergency": "紧急情况",
+  "emergencyManagement": "紧急管理",
+  "rollCall": "点名",
+  "emergencyEventHistory": "紧急事件历史",
+  "panicButton": "紧急按钮",
+  "community": "社区",
+  "communityManagement": "社区管理",
+  "feedback/inquiry": "反馈/查询",
+  "discussion": "讨论",
+  "role": "角色",
+  "roleManagement": "角色管理",
+  "admin": "管理员",
+  "security": "安全",
+  "committee": "委员会",
+  "reports": "报告",
+  "reportsAnalytics": "报告分析",
+  "generalReports": "一般报告",
+  "auditTrail": "审计跟踪",
+  "securityCallLogs": "安全通话记录",
+  "settings": "设置",
+  "systemSettings": {
+    "title": "系统设置",
+    "description": "配置欢迎消息、模块设置和系统假期",
+    "greetingMessage": {
+      "title": "欢迎消息",
+      "description": "配置欢迎消息和居民通知"
+    },
+    "moduleSettings": {
+      "title": "模块设置",
+      "description": "启用/禁用模块并配置系统范围的设置"
+    },
+    "workAndPublicHolidays": {
+      "title": "工作和公共假期",
+      "description": "管理假期日历和工作日安排"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "语言和本地化",
+        "subTitle": "应用程序语言",
+        "description": "选择您的首选应用程序界面语言。更改将立即生效。",
+        "message": "您的语言偏好将被保存，并在未来的访问中自动应用。"
+      }
+    }
+  },
+  "greetingMessage": "问候信息",
+  "moduleSettings": "模块设置",
+  "work&publicHolidays": "工作和公共假期",
+  "e-billing": "电子账单",
+  "tenants": "租户",
+  "visitors": "访客",
+  "accessControl": "访问控制",
+  "maintenance": "维护",
+  "commercial": "商业",
+  "parking": "停车",
+  "library": "图书馆",
+  "hrServices": "人力资源服务",
+  "analytics": "分析",
+  "adminPortal": "管理员门户",
+
+  "welcomeMessage": "欢迎使用我们的应用程序",
+  "notificationMessage_one": "您有 {{count}} 条新通知",
+  "notificationMessage_other": "您有 {{count}} 条新通知",
+  "welcomeUserMessage": "欢迎，<1>用户</1>！"
+}

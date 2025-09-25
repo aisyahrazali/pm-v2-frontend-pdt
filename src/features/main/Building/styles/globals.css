@@ -1,0 +1,2114 @@
+/* Tailwind CSS custom variant - ignore CSS linter warnings */
+/* @custom-variant dark (&:is(.dark *)); */
+
+:root {
+  --font-size: 14px;
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.25rem; /* 20px */
+  --text-2xl: 1.5rem; /* 24px */
+  --text-3xl: 1.875rem; /* 30px */
+  --text-4xl: 2.25rem; /* 36px */
+  --background: #fefefe;
+  --foreground: #1f2937;
+  --card: #ffffff;
+  --card-foreground: #1f2937;
+  --popover: #ffffff;
+  --popover-foreground: #1f2937;
+  --primary: #2b7fff;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #334155;
+  --muted: #f8fafc;
+  --muted-foreground: #64748b;
+  --accent: #e0f2fe;
+  --accent-foreground: #0f172a;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 163, 184, 0.2);
+  --input: transparent;
+  --input-background: #f8fafc;
+  --switch-background: #cbd5e1;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --ring: #3b82f6;
+  --chart-1: #3b82f6;
+  --chart-2: #10b981;
+  --chart-3: #f59e0b;
+  --chart-4: #ef4444;
+  --chart-5: #8b5cf6;
+  --chart-6: #06b6d4;
+  --chart-7: #ec4899;
+  --chart-8: #84cc16;
+  --success: #10b981;
+  --success-foreground: #ffffff;
+  --warning: #f59e0b;
+  --warning-foreground: #ffffff;
+  --info: #06b6d4;
+  --info-foreground: #ffffff;
+  --radius: 0.75rem;
+  --sidebar: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  --sidebar-foreground: #334155;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #475569;
+  --sidebar-border: rgba(148, 163, 184, 0.15);
+  --sidebar-ring: #3b82f6;
+
+  /* H1 Gradient Colors */
+  --h1-gradient-start: #3b82f6;
+  --h1-gradient-end: #1d4ed8;
+
+  /* Module Colors */
+  --color-building: #3b82f6;
+  --color-developer: #f59e0b;
+  --color-management: #10b981;
+  --color-facility: #8b5cf6;
+  --color-event: #ec4899;
+  --color-emergency: #ef4444;
+  --color-community: #06b6d4;
+  --color-role: #84cc16;
+  --color-reports: #6366f1;
+  --color-settings: #64748b;
+
+  /* Light backgrounds for module cards */
+  --bg-building: rgba(59, 130, 246, 0.1);
+  --bg-developer: rgba(245, 158, 11, 0.1);
+  --bg-management: rgba(16, 185, 129, 0.1);
+  --bg-facility: rgba(139, 92, 246, 0.1);
+  --bg-event: rgba(236, 72, 153, 0.1);
+  --bg-emergency: rgba(239, 68, 68, 0.1);
+  --bg-community: rgba(6, 182, 212, 0.1);
+  --bg-role: rgba(132, 204, 22, 0.1);
+  --bg-reports: rgba(99, 102, 241, 0.1);
+  --bg-settings: rgba(100, 116, 139, 0.1);
+
+  /* Beautiful Rainbow Spectrum Icon Colors - flowing like a rainbow */
+  --icon-gradient-1: #3b82f6; /* Dashboard - Blue */
+  --icon-gradient-2: #0ea5e9; /* Building - Sky Blue */
+  --icon-gradient-3: #06b6d4; /* Developer - Cyan */
+  --icon-gradient-4: #14b8a6; /* Management - Teal */
+  --icon-gradient-5: #10b981; /* Facility - Emerald */
+  --icon-gradient-6: #22c55e; /* Event - Green */
+  --icon-gradient-7: #84cc16; /* Emergency - Lime */
+  --icon-gradient-8: #eab308; /* Community - Yellow */
+  --icon-gradient-9: #f59e0b; /* Role - Amber */
+  --icon-gradient-10: #f97316; /* Reports - Orange */
+  --icon-gradient-11: #ef4444; /* Settings - Red */
+  --icon-gradient-12: #f43f5e; /* E-Billing - Rose */
+  --icon-gradient-13: #ec4899; /* Tenants - Pink */
+  --icon-gradient-14: #d946ef; /* Visitor - Fuchsia */
+  --icon-gradient-15: #c026d3; /* Access Control - Magenta */
+  --icon-gradient-16: #a855f7; /* Maintenance - Purple */
+  --icon-gradient-17: #8b5cf6; /* Commercial - Violet */
+  --icon-gradient-18: #7c3aed; /* Parking - Deep Purple */
+  --icon-gradient-19: #6366f1; /* Library - Indigo */
+  --icon-gradient-20: #4f46e5; /* HR Services - Deep Indigo */
+  --icon-gradient-21: #059669; /* Analytics - Deep Emerald */
+
+  /* Premium Gradient Colors - Gold/Amber Theme */
+  --premium-gradient-start: #fbbf24;
+  --premium-gradient-middle: #f59e0b;
+  --premium-gradient-end: #d97706;
+  --premium-text: #ffffff;
+  --premium-border: #fbbf24;
+
+  /* NEW Tag Colors - Purple/Violet Theme */
+  --new-gradient-start: #8b5cf6;
+  --new-gradient-middle: #7c3aed;
+  --new-gradient-end: #6d28d9;
+  --new-text: #ffffff;
+  --new-border: #8b5cf6;
+
+  /* Toast Colors - Based on Guidelines */
+  --toast-success-bg: #ecfdf5;
+  --toast-success-accent: #16a34a;
+  --toast-success-text: #065f46;
+  --toast-info-bg: #eff6ff;
+  --toast-info-accent: #2563eb;
+  --toast-info-text: #1e3a8a;
+  --toast-warning-bg: #fffbeb;
+  --toast-warning-accent: #d97706;
+  --toast-warning-text: #78350f;
+  --toast-error-bg: #fef2f2;
+  --toast-error-accent: #dc2626;
+  --toast-error-text: #7f1d1d;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card: #1e293b;
+  --card-foreground: #f1f5f9;
+  --popover: #1e293b;
+  --popover-foreground: #f1f5f9;
+  --primary: #2b7fff;
+  --primary-foreground: #ffffff;
+  --secondary: #334155;
+  --secondary-foreground: #f1f5f9;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #334155;
+  --accent-foreground: #f1f5f9;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(148, 163, 184, 0.2);
+  --input: #334155;
+  --input-background: #1e293b;
+  --switch-background: #475569;
+  --ring: #3b82f6;
+  --chart-1: #60a5fa;
+  --chart-2: #34d399;
+  --chart-3: #fbbf24;
+  --chart-4: #f87171;
+  --chart-5: #a78bfa;
+  --chart-6: #22d3ee;
+  --chart-7: #f472b6;
+  --chart-8: #a3e635;
+  --success: #10b981;
+  --success-foreground: #ffffff;
+  --warning: #f59e0b;
+  --warning-foreground: #ffffff;
+  --info: #06b6d4;
+  --info-foreground: #ffffff;
+  --sidebar: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  --sidebar-foreground: #f1f5f9;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #334155;
+  --sidebar-accent-foreground: #f1f5f9;
+  --sidebar-border: rgba(148, 163, 184, 0.15);
+  --sidebar-ring: #3b82f6;
+
+  /* H1 Gradient Colors for Dark Mode */
+  --h1-gradient-start: #60a5fa;
+  --h1-gradient-end: #3b82f6;
+
+  /* Module Colors for Dark Mode */
+  --color-building: #60a5fa;
+  --color-developer: #fbbf24;
+  --color-management: #34d399;
+  --color-facility: #a78bfa;
+  --color-event: #f472b6;
+  --color-emergency: #f87171;
+  --color-community: #22d3ee;
+  --color-role: #a3e635;
+  --color-reports: #818cf8;
+  --color-settings: #94a3b8;
+
+  /* Dark backgrounds for module cards */
+  --bg-building: rgba(59, 130, 246, 0.15);
+  --bg-developer: rgba(245, 158, 11, 0.15);
+  --bg-management: rgba(16, 185, 129, 0.15);
+  --bg-facility: rgba(139, 92, 246, 0.15);
+  --bg-event: rgba(236, 72, 153, 0.15);
+  --bg-emergency: rgba(239, 68, 68, 0.15);
+  --bg-community: rgba(6, 182, 212, 0.15);
+  --bg-role: rgba(132, 204, 22, 0.15);
+  --bg-reports: rgba(99, 102, 241, 0.15);
+  --bg-settings: rgba(100, 116, 139, 0.15);
+
+  /* Beautiful Rainbow Spectrum for Dark Mode - brighter versions */
+  --icon-gradient-1: #60a5fa; /* Dashboard - Light Blue */
+  --icon-gradient-2: #38bdf8; /* Building - Light Sky */
+  --icon-gradient-3: #22d3ee; /* Developer - Light Cyan */
+  --icon-gradient-4: #2dd4bf; /* Management - Light Teal */
+  --icon-gradient-5: #34d399; /* Facility - Light Emerald */
+  --icon-gradient-6: #4ade80; /* Event - Light Green */
+  --icon-gradient-7: #a3e635; /* Emergency - Light Lime */
+  --icon-gradient-8: #fbbf24; /* Community - Light Yellow */
+  --icon-gradient-9: #fbbf24; /* Role - Light Amber */
+  --icon-gradient-10: #fb923c; /* Reports - Light Orange */
+  --icon-gradient-11: #f87171; /* Settings - Light Red */
+  --icon-gradient-12: #fb7185; /* E-Billing - Light Rose */
+  --icon-gradient-13: #f472b6; /* Tenants - Light Pink */
+  --icon-gradient-14: #e879f9; /* Visitor - Light Fuchsia */
+  --icon-gradient-15: #d946ef; /* Access Control - Light Magenta */
+  --icon-gradient-16: #a78bfa; /* Maintenance - Light Purple */
+  --icon-gradient-17: #a78bfa; /* Commercial - Light Violet */
+  --icon-gradient-18: #8b5cf6; /* Parking - Light Deep Purple */
+  --icon-gradient-19: #818cf8; /* Library - Light Indigo */
+  --icon-gradient-20: #6366f1; /* HR Services - Light Deep Indigo */
+  --icon-gradient-21: #10b981; /* Analytics - Light Deep Emerald */
+
+  /* Premium Gradient Colors for Dark Mode - Gold/Amber Theme */
+  --premium-gradient-start: #fcd34d;
+  --premium-gradient-middle: #fbbf24;
+  --premium-gradient-end: #f59e0b;
+  --premium-text: #ffffff;
+  --premium-border: #fcd34d;
+
+  /* NEW Tag Colors for Dark Mode - Purple/Violet Theme */
+  --new-gradient-start: #a78bfa;
+  --new-gradient-middle: #8b5cf6;
+  --new-gradient-end: #7c3aed;
+  --new-text: #ffffff;
+  --new-border: #a78bfa;
+
+  /* Toast Colors for Dark Mode */
+  --toast-success-bg: rgba(16, 163, 74, 0.15);
+  --toast-success-accent: #22c55e;
+  --toast-success-text: #bbf7d0;
+  --toast-info-bg: rgba(37, 99, 235, 0.15);
+  --toast-info-accent: #3b82f6;
+  --toast-info-text: #dbeafe;
+  --toast-warning-bg: rgba(217, 119, 6, 0.15);
+  --toast-warning-accent: #f59e0b;
+  --toast-warning-text: #fef3c7;
+  --toast-error-bg: rgba(220, 38, 38, 0.15);
+  --toast-error-accent: #ef4444;
+  --toast-error-text: #fecaca;
+}
+
+/* Note: Tailwind CSS @theme directive was removed to avoid CSS linter warnings */
+/* The color theme properties that were here have been removed for CSS compatibility */
+
+@layer base {
+  * {
+    border: var(--border);
+    outline: var(--ring) / 50;
+  }
+
+  /* Table focus removal - prevent blue rectangles in table center */
+  table,
+  tbody,
+  tr,
+  td,
+  th {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  table:focus,
+  tbody:focus,
+  tr:focus,
+  td:focus,
+  th:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: inherit !important;
+  }
+
+  /* Remove focus from table elements but keep checkbox functionality */
+  [role="table"],
+  [role="row"],
+  [role="cell"],
+  [role="columnheader"] {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  [role="table"]:focus,
+  [role="row"]:focus,
+  [role="cell"]:focus,
+  [role="columnheader"]:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: inherit !important;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    background: linear-gradient(135deg, #fefefe 0%, #f8fafc 100%);
+    font-size: 14px;
+  }
+
+  /* Global selection and focus removal for tables */
+  * {
+    -webkit-tap-highlight-color: transparent !important;
+  }
+
+  /* Comprehensive table focus and selection removal */
+  table,
+  table * {
+    -webkit-focus-ring-color: transparent !important;
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+  }
+
+  table *:focus,
+  table *:active,
+  table *:hover {
+    outline: none !important;
+    -webkit-focus-ring-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  /* Remove any possible browser blue highlighting */
+  table *::selection,
+  table *::-moz-selection {
+    background: transparent !important;
+    color: inherit !important;
+  }
+
+  /* Prevent table from becoming focusable */
+  table[tabindex],
+  tr[tabindex],
+  td[tabindex],
+  th[tabindex] {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  .dark body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.5;
+      background: linear-gradient(
+        90deg,
+        var(--color-h1-gradient-start) 0%,
+        var(--color-h1-gradient-end) 100%
+      );
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+/* Custom utility classes for module colors */
+@layer utilities {
+  .bg-module-building {
+    background-color: var(--color-bg-building);
+  }
+  .bg-module-developer {
+    background-color: var(--color-bg-developer);
+  }
+  .bg-module-management {
+    background-color: var(--color-bg-management);
+  }
+  .bg-module-facility {
+    background-color: var(--color-bg-facility);
+  }
+  .bg-module-event {
+    background-color: var(--color-bg-event);
+  }
+  .bg-module-emergency {
+    background-color: var(--color-bg-emergency);
+  }
+  .bg-module-community {
+    background-color: var(--color-bg-community);
+  }
+  .bg-module-role {
+    background-color: var(--color-bg-role);
+  }
+  .bg-module-reports {
+    background-color: var(--color-bg-reports);
+  }
+  .bg-module-settings {
+    background-color: var(--color-bg-settings);
+  }
+
+  .text-module-building {
+    color: var(--color-module-building);
+  }
+  .text-module-developer {
+    color: var(--color-module-developer);
+  }
+  .text-module-management {
+    color: var(--color-module-management);
+  }
+  .text-module-facility {
+    color: var(--color-module-facility);
+  }
+  .text-module-event {
+    color: var(--color-module-event);
+  }
+  .text-module-emergency {
+    color: var(--color-module-emergency);
+  }
+  .text-module-community {
+    color: var(--color-module-community);
+  }
+  .text-module-role {
+    color: var(--color-module-role);
+  }
+  .text-module-reports {
+    color: var(--color-module-reports);
+  }
+  .text-module-settings {
+    color: var(--color-module-settings);
+  }
+
+  .border-module-building {
+    border-color: var(--color-module-building);
+  }
+  .border-module-developer {
+    border-color: var(--color-module-developer);
+  }
+  .border-module-management {
+    border-color: var(--color-module-management);
+  }
+  .border-module-facility {
+    border-color: var(--color-module-facility);
+  }
+  .border-module-event {
+    border-color: var(--color-module-event);
+  }
+  .border-module-emergency {
+    border-color: var(--color-module-emergency);
+  }
+  .border-module-community {
+    border-color: var(--color-module-community);
+  }
+  .border-module-role {
+    border-color: var(--color-module-role);
+  }
+  .border-module-reports {
+    border-color: var(--color-module-reports);
+  }
+  .border-module-settings {
+    border-color: var(--color-module-settings);
+  }
+
+  /* Rainbow Spectrum Icon Colors */
+  .text-icon-1 {
+    color: var(--color-icon-1);
+  }
+  .text-icon-2 {
+    color: var(--color-icon-2);
+  }
+  .text-icon-3 {
+    color: var(--color-icon-3);
+  }
+  .text-icon-4 {
+    color: var(--color-icon-4);
+  }
+  .text-icon-5 {
+    color: var(--color-icon-5);
+  }
+  .text-icon-6 {
+    color: var(--color-icon-6);
+  }
+  .text-icon-7 {
+    color: var(--color-icon-7);
+  }
+  .text-icon-8 {
+    color: var(--color-icon-8);
+  }
+  .text-icon-9 {
+    color: var(--color-icon-9);
+  }
+  .text-icon-10 {
+    color: var(--color-icon-10);
+  }
+  .text-icon-11 {
+    color: var(--color-icon-11);
+  }
+  .text-icon-12 {
+    color: var(--color-icon-12);
+  }
+  .text-icon-13 {
+    color: var(--color-icon-13);
+  }
+  .text-icon-14 {
+    color: var(--color-icon-14);
+  }
+  .text-icon-15 {
+    color: var(--color-icon-15);
+  }
+  .text-icon-16 {
+    color: var(--color-icon-16);
+  }
+  .text-icon-17 {
+    color: var(--color-icon-17);
+  }
+  .text-icon-18 {
+    color: var(--color-icon-18);
+  }
+  .text-icon-19 {
+    color: var(--color-icon-19);
+  }
+  .text-icon-20 {
+    color: var(--color-icon-20);
+  }
+  .text-icon-21 {
+    color: var(--color-icon-21);
+  }
+
+  /* H1 Gradient Text Utility Class */
+  .text-h1-gradient {
+    background: linear-gradient(
+      90deg,
+      var(--color-h1-gradient-start) 0%,
+      var(--color-h1-gradient-end) 100%
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: var(--font-weight-bold);
+  }
+
+  /* Toast Notification Styles - Based on Guidelines */
+  .toast-success {
+    background-color: var(--color-toast-success-bg);
+    color: var(--color-toast-success-text);
+    border-left: 4px solid var(--color-toast-success-accent);
+  }
+
+  .toast-info {
+    background-color: var(--color-toast-info-bg);
+    color: var(--color-toast-info-text);
+    border-left: 4px solid var(--color-toast-info-accent);
+  }
+
+  .toast-warning {
+    background-color: var(--color-toast-warning-bg);
+    color: var(--color-toast-warning-text);
+    border-left: 4px solid var(--color-toast-warning-accent);
+  }
+
+  .toast-error {
+    background-color: var(--color-toast-error-bg);
+    color: var(--color-toast-error-text);
+    border-left: 4px solid var(--color-toast-error-accent);
+  }
+
+  /* Sonner Toast Left Border Styling - Adding colored left borders */
+  [data-sonner-toast] {
+    border-left: 4px solid transparent !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  /* Toast Type-Specific Left Borders */
+  [data-sonner-toast][data-type="success"] {
+    border-left-color: var(--color-toast-success-accent) !important;
+    background-color: var(--color-toast-success-bg) !important;
+    color: var(--color-toast-success-text) !important;
+  }
+
+  [data-sonner-toast][data-type="error"] {
+    border-left-color: var(--color-toast-error-accent) !important;
+    background-color: var(--color-toast-error-bg) !important;
+    color: var(--color-toast-error-text) !important;
+  }
+
+  [data-sonner-toast][data-type="warning"] {
+    border-left-color: var(--color-toast-warning-accent) !important;
+    background-color: var(--color-toast-warning-bg) !important;
+    color: var(--color-toast-warning-text) !important;
+  }
+
+  [data-sonner-toast][data-type="info"] {
+    border-left-color: var(--color-toast-info-accent) !important;
+    background-color: var(--color-toast-info-bg) !important;
+    color: var(--color-toast-info-text) !important;
+  }
+
+  /* Default toast (no type) */
+  [data-sonner-toast]:not([data-type]) {
+    border-left-color: var(--color-toast-info-accent) !important;
+    background-color: var(--color-toast-info-bg) !important;
+    color: var(--color-toast-info-text) !important;
+  }
+
+  .toast-icon-success {
+    color: var(--color-toast-success-accent);
+  }
+  .toast-icon-info {
+    color: var(--color-toast-info-accent);
+  }
+  .toast-icon-warning {
+    color: var(--color-toast-warning-accent);
+  }
+  .toast-icon-error {
+    color: var(--color-toast-error-accent);
+  }
+
+  /* Toast container padding and spacing */
+  [data-sonner-toast] {
+    position: relative !important;
+    padding: 0 !important;
+    min-width: 350px !important;
+    max-width: 420px !important;
+  }
+
+  /* Sonner Toast Close Button Positioning and Styling - Following Guidelines */
+  [data-sonner-toast] {
+    position: relative !important;
+  }
+
+  /* Multiple selectors to ensure we catch the Sonner close button */
+  [data-sonner-toast] [data-close-button],
+  [data-sonner-toast] button[data-close],
+  [data-sonner-toast] button[aria-label="Close"],
+  [data-sonner-toast] button[aria-label*="close"],
+  [data-sonner-toast] button[aria-label*="Close"],
+  [data-sonner-toast] .sonner-close-button,
+  [data-sonner-toast] button:last-child {
+    position: absolute !important;
+    top: -4px !important;
+    right: -4px !important;
+    left: auto !important;
+    z-index: 1000 !important;
+    width: 20px !important;
+    height: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    background: var(--color-toast-info-bg) !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+    cursor: pointer !important;
+    backdrop-filter: blur(8px) !important;
+    transform: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2) !important;
+  }
+
+  /* Hover effects for multiple selectors (default/info toasts) */
+  [data-sonner-toast] [data-close-button]:hover,
+  [data-sonner-toast] button[data-close]:hover,
+  [data-sonner-toast] button[aria-label="Close"]:hover,
+  [data-sonner-toast] button[aria-label*="close"]:hover,
+  [data-sonner-toast] button[aria-label*="Close"]:hover,
+  [data-sonner-toast] .sonner-close-button:hover,
+  [data-sonner-toast] button:last-child:hover {
+    background: var(--color-toast-info-bg) !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+    backdrop-filter: blur(12px) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+  }
+
+  /* Success Toast Close Button Default and Hover Styling */
+  [data-sonner-toast][data-type="success"] [data-close-button],
+  [data-sonner-toast][data-type="success"] button[data-close],
+  [data-sonner-toast][data-type="success"] button[aria-label="Close"],
+  [data-sonner-toast][data-type="success"] button[aria-label*="close"],
+  [data-sonner-toast][data-type="success"] button[aria-label*="Close"],
+  [data-sonner-toast][data-type="success"] .sonner-close-button,
+  [data-sonner-toast][data-type="success"] button:last-child {
+    background: var(--color-toast-success-bg) !important;
+    border-color: rgba(22, 163, 74, 0.3) !important;
+    color: var(--color-toast-success-text) !important;
+    box-shadow: 0 2px 8px rgba(22, 163, 74, 0.2) !important;
+  }
+
+  [data-sonner-toast][data-type="success"] [data-close-button]:hover,
+  [data-sonner-toast][data-type="success"] button[data-close]:hover,
+  [data-sonner-toast][data-type="success"] button[aria-label="Close"]:hover,
+  [data-sonner-toast][data-type="success"] button[aria-label*="close"]:hover,
+  [data-sonner-toast][data-type="success"] button[aria-label*="Close"]:hover,
+  [data-sonner-toast][data-type="success"] .sonner-close-button:hover,
+  [data-sonner-toast][data-type="success"] button:last-child:hover {
+    background: var(--color-toast-success-bg) !important;
+    border-color: rgba(22, 163, 74, 0.3) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3) !important;
+    color: var(--color-toast-success-text) !important;
+  }
+
+  /* Error Toast Close Button Default and Hover Styling */
+  [data-sonner-toast][data-type="error"] [data-close-button],
+  [data-sonner-toast][data-type="error"] button[data-close],
+  [data-sonner-toast][data-type="error"] button[aria-label="Close"],
+  [data-sonner-toast][data-type="error"] button[aria-label*="close"],
+  [data-sonner-toast][data-type="error"] button[aria-label*="Close"],
+  [data-sonner-toast][data-type="error"] .sonner-close-button,
+  [data-sonner-toast][data-type="error"] button:last-child {
+    background: var(--color-toast-error-bg) !important;
+    border-color: rgba(220, 38, 38, 0.3) !important;
+    color: var(--color-toast-error-text) !important;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.2) !important;
+  }
+
+  [data-sonner-toast][data-type="error"] [data-close-button]:hover,
+  [data-sonner-toast][data-type="error"] button[data-close]:hover,
+  [data-sonner-toast][data-type="error"] button[aria-label="Close"]:hover,
+  [data-sonner-toast][data-type="error"] button[aria-label*="close"]:hover,
+  [data-sonner-toast][data-type="error"] button[aria-label*="Close"]:hover,
+  [data-sonner-toast][data-type="error"] .sonner-close-button:hover,
+  [data-sonner-toast][data-type="error"] button:last-child:hover {
+    background: var(--color-toast-error-bg) !important;
+    border-color: rgba(220, 38, 38, 0.3) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+    color: var(--color-toast-error-text) !important;
+  }
+
+  /* Warning Toast Close Button Default and Hover Styling */
+  [data-sonner-toast][data-type="warning"] [data-close-button],
+  [data-sonner-toast][data-type="warning"] button[data-close],
+  [data-sonner-toast][data-type="warning"] button[aria-label="Close"],
+  [data-sonner-toast][data-type="warning"] button[aria-label*="close"],
+  [data-sonner-toast][data-type="warning"] button[aria-label*="Close"],
+  [data-sonner-toast][data-type="warning"] .sonner-close-button,
+  [data-sonner-toast][data-type="warning"] button:last-child {
+    background: var(--color-toast-warning-bg) !important;
+    border-color: rgba(217, 119, 6, 0.3) !important;
+    color: var(--color-toast-warning-text) !important;
+    box-shadow: 0 2px 8px rgba(217, 119, 6, 0.2) !important;
+  }
+
+  [data-sonner-toast][data-type="warning"] [data-close-button]:hover,
+  [data-sonner-toast][data-type="warning"] button[data-close]:hover,
+  [data-sonner-toast][data-type="warning"] button[aria-label="Close"]:hover,
+  [data-sonner-toast][data-type="warning"] button[aria-label*="close"]:hover,
+  [data-sonner-toast][data-type="warning"] button[aria-label*="Close"]:hover,
+  [data-sonner-toast][data-type="warning"] .sonner-close-button:hover,
+  [data-sonner-toast][data-type="warning"] button:last-child:hover {
+    background: var(--color-toast-warning-bg) !important;
+    border-color: rgba(217, 119, 6, 0.3) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3) !important;
+    color: var(--color-toast-warning-text) !important;
+  }
+
+  /* Dark Mode Toast Close Button - Default State */
+  .dark [data-sonner-toast] [data-close-button],
+  .dark [data-sonner-toast] button[data-close],
+  .dark [data-sonner-toast] button[aria-label="Close"],
+  .dark [data-sonner-toast] button[aria-label*="close"],
+  .dark [data-sonner-toast] button[aria-label*="Close"],
+  .dark [data-sonner-toast] .sonner-close-button,
+  .dark [data-sonner-toast] button:last-child {
+    background: var(--color-toast-info-bg) !important;
+    border-color: rgba(59, 130, 246, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2) !important;
+  }
+
+  /* Dark Mode Success Toast Close Button */
+  .dark [data-sonner-toast][data-type="success"] [data-close-button],
+  .dark [data-sonner-toast][data-type="success"] button[data-close],
+  .dark [data-sonner-toast][data-type="success"] button[aria-label="Close"],
+  .dark [data-sonner-toast][data-type="success"] button[aria-label*="close"],
+  .dark [data-sonner-toast][data-type="success"] button[aria-label*="Close"],
+  .dark [data-sonner-toast][data-type="success"] .sonner-close-button,
+  .dark [data-sonner-toast][data-type="success"] button:last-child {
+    background: var(--color-toast-success-bg) !important;
+    border-color: rgba(34, 197, 94, 0.3) !important;
+    color: var(--color-toast-success-text) !important;
+    box-shadow: 0 2px 8px rgba(16, 163, 74, 0.2) !important;
+  }
+
+  /* Dark Mode Error Toast Close Button */
+  .dark [data-sonner-toast][data-type="error"] [data-close-button],
+  .dark [data-sonner-toast][data-type="error"] button[data-close],
+  .dark [data-sonner-toast][data-type="error"] button[aria-label="Close"],
+  .dark [data-sonner-toast][data-type="error"] button[aria-label*="close"],
+  .dark [data-sonner-toast][data-type="error"] button[aria-label*="Close"],
+  .dark [data-sonner-toast][data-type="error"] .sonner-close-button,
+  .dark [data-sonner-toast][data-type="error"] button:last-child {
+    background: var(--color-toast-error-bg) !important;
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    color: var(--color-toast-error-text) !important;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.2) !important;
+  }
+
+  /* Dark Mode Warning Toast Close Button */
+  .dark [data-sonner-toast][data-type="warning"] [data-close-button],
+  .dark [data-sonner-toast][data-type="warning"] button[data-close],
+  .dark [data-sonner-toast][data-type="warning"] button[aria-label="Close"],
+  .dark [data-sonner-toast][data-type="warning"] button[aria-label*="close"],
+  .dark [data-sonner-toast][data-type="warning"] button[aria-label*="Close"],
+  .dark [data-sonner-toast][data-type="warning"] .sonner-close-button,
+  .dark [data-sonner-toast][data-type="warning"] button:last-child {
+    background: var(--color-toast-warning-bg) !important;
+    border-color: rgba(245, 158, 11, 0.3) !important;
+    color: var(--color-toast-warning-text) !important;
+    box-shadow: 0 2px 8px rgba(217, 119, 6, 0.2) !important;
+  }
+
+  /* Dark Mode Toast Close Button - Hover State */
+  .dark [data-sonner-toast] [data-close-button]:hover,
+  .dark [data-sonner-toast] button[data-close]:hover,
+  .dark [data-sonner-toast] button[aria-label="Close"]:hover,
+  .dark [data-sonner-toast] button[aria-label*="close"]:hover,
+  .dark [data-sonner-toast] button[aria-label*="Close"]:hover,
+  .dark [data-sonner-toast] .sonner-close-button:hover,
+  .dark [data-sonner-toast] button:last-child:hover {
+    background: var(--color-toast-info-bg) !important;
+    border-color: rgba(59, 130, 246, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+  }
+
+  /* Dark Mode Success Toast Close Button Hover */
+  .dark [data-sonner-toast][data-type="success"] [data-close-button]:hover,
+  .dark [data-sonner-toast][data-type="success"] button[data-close]:hover,
+  .dark
+    [data-sonner-toast][data-type="success"]
+    button[aria-label="Close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="success"]
+    button[aria-label*="close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="success"]
+    button[aria-label*="Close"]:hover,
+  .dark [data-sonner-toast][data-type="success"] .sonner-close-button:hover,
+  .dark [data-sonner-toast][data-type="success"] button:last-child:hover {
+    background: var(--color-toast-success-bg) !important;
+    border-color: rgba(34, 197, 94, 0.3) !important;
+    color: var(--color-toast-success-text) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(16, 163, 74, 0.3) !important;
+  }
+
+  /* Dark Mode Error Toast Close Button Hover */
+  .dark [data-sonner-toast][data-type="error"] [data-close-button]:hover,
+  .dark [data-sonner-toast][data-type="error"] button[data-close]:hover,
+  .dark [data-sonner-toast][data-type="error"] button[aria-label="Close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="error"]
+    button[aria-label*="close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="error"]
+    button[aria-label*="Close"]:hover,
+  .dark [data-sonner-toast][data-type="error"] .sonner-close-button:hover,
+  .dark [data-sonner-toast][data-type="error"] button:last-child:hover {
+    background: var(--color-toast-error-bg) !important;
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    color: var(--color-toast-error-text) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+  }
+
+  /* Dark Mode Warning Toast Close Button Hover */
+  .dark [data-sonner-toast][data-type="warning"] [data-close-button]:hover,
+  .dark [data-sonner-toast][data-type="warning"] button[data-close]:hover,
+  .dark
+    [data-sonner-toast][data-type="warning"]
+    button[aria-label="Close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="warning"]
+    button[aria-label*="close"]:hover,
+  .dark
+    [data-sonner-toast][data-type="warning"]
+    button[aria-label*="Close"]:hover,
+  .dark [data-sonner-toast][data-type="warning"] .sonner-close-button:hover,
+  .dark [data-sonner-toast][data-type="warning"] button:last-child:hover {
+    background: var(--color-toast-warning-bg) !important;
+    border-color: rgba(245, 158, 11, 0.3) !important;
+    color: var(--color-toast-warning-text) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3) !important;
+  }
+
+  /* FORCE SONNER CLOSE BUTTON TO TOP RIGHT - ULTRA HIGH SPECIFICITY */
+  li[data-sonner-toast] button,
+  div[data-sonner-toast] button,
+  [data-sonner-toast] > button,
+  [data-sonner-toast] button {
+    position: absolute !important;
+    top: -4px !important;
+    right: -4px !important;
+    left: auto !important;
+    bottom: auto !important;
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    min-height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+    z-index: 1000 !important;
+    transform: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    background: var(--color-toast-info-bg) !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+    cursor: pointer !important;
+    backdrop-filter: blur(8px) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2) !important;
+  }
+
+  /* Hover effects for close button */
+  li[data-sonner-toast] button:hover,
+  div[data-sonner-toast] button:hover,
+  [data-sonner-toast] > button:hover,
+  [data-sonner-toast] button:hover {
+    background: var(--color-toast-info-bg) !important;
+    border: 1px solid rgba(37, 99, 235, 0.3) !important;
+    backdrop-filter: blur(12px) !important;
+    transform: scale(1.15) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+    color: var(--color-toast-info-text) !important;
+  }
+
+  /* Override any flex positioning that might affect close button */
+  [data-sonner-toast] {
+    position: relative !important;
+  }
+
+  /* Toast Content Layout - Dynamic alignment based on content */
+  [data-sonner-toast] > div {
+    display: flex !important;
+    gap: 8px !important;
+    align-items: flex-start !important;
+    padding: 16px !important;
+  }
+
+  /* Left alignment when only title (no description) */
+  [data-sonner-toast]:not(:has([data-description])) > div {
+    align-items: flex-start !important;
+  }
+
+  /* Toast Icon Alignment - Flexible based on content */
+  [data-sonner-toast] [data-icon],
+  [data-sonner-toast] .toast-icon,
+  [data-sonner-toast] > div:first-child {
+    align-self: flex-start !important;
+    margin-top: 0px !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Left-align icon when no description */
+  [data-sonner-toast]:not(:has([data-description])) [data-icon],
+  [data-sonner-toast]:not(:has([data-description])) .toast-icon,
+  [data-sonner-toast]:not(:has([data-description])) > div:first-child {
+    align-self: flex-start !important;
+  }
+
+  /* Target the SVG icons specifically */
+  [data-sonner-toast] svg:first-child,
+  [data-sonner-toast] > div:first-child svg {
+    margin-top: 0px !important;
+    flex-shrink: 0 !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  /* Make the close button X icon smaller */
+  [data-sonner-toast] button svg,
+  [data-sonner-toast] button [data-icon],
+  [data-sonner-toast] [data-close-button] svg,
+  [data-sonner-toast] button[aria-label="Close"] svg,
+  [data-sonner-toast] button[aria-label*="close"] svg,
+  [data-sonner-toast] button[aria-label*="Close"] svg,
+  [data-sonner-toast] .sonner-close-button svg,
+  [data-sonner-toast] button:last-child svg {
+    width: 12px !important;
+    height: 12px !important;
+    stroke-width: 2.5 !important;
+    color: inherit !important;
+  }
+
+  /* Success toast close button X icon */
+  [data-sonner-toast][data-type="success"] button svg {
+    color: var(--color-toast-success-text) !important;
+  }
+
+  /* Error toast close button X icon */
+  [data-sonner-toast][data-type="error"] button svg {
+    color: var(--color-toast-error-text) !important;
+  }
+
+  /* Warning toast close button X icon */
+  [data-sonner-toast][data-type="warning"] button svg {
+    color: var(--color-toast-warning-text) !important;
+  }
+
+  /* Info/default toast close button X icon */
+  [data-sonner-toast][data-type="info"] button svg,
+  [data-sonner-toast]:not([data-type]) button svg {
+    color: var(--color-toast-info-text) !important;
+  }
+
+  /* Icon Colors Based on Toast Type */
+  [data-sonner-toast][data-type="success"] svg {
+    color: var(--color-toast-success-accent) !important;
+  }
+
+  [data-sonner-toast][data-type="error"] svg {
+    color: var(--color-toast-error-accent) !important;
+  }
+
+  [data-sonner-toast][data-type="warning"] svg {
+    color: var(--color-toast-warning-accent) !important;
+  }
+
+  [data-sonner-toast][data-type="info"] svg {
+    color: var(--color-toast-info-accent) !important;
+  }
+
+  [data-sonner-toast]:not([data-type]) svg {
+    color: var(--color-toast-info-accent) !important;
+  }
+
+  /* Toast Text Content Styling */
+  [data-sonner-toast] [data-title] {
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  [data-sonner-toast] [data-description] {
+    font-weight: 400 !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin: 0px 0 0 0 !important;
+    padding: 0 !important;
+    opacity: 0.9 !important;
+  }
+
+  /* Text container alignment */
+  [data-sonner-toast] > div:last-child {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    flex: 1 !important;
+  }
+
+  /* Left-align text when no description */
+  [data-sonner-toast]:not(:has([data-description])) > div:last-child {
+    justify-content: flex-start !important;
+  }
+
+  /* Sonner Toaster Container - Top Right Position */
+  .toaster.group {
+    position: fixed !important;
+    top: 16px !important;
+    right: 16px !important;
+    z-index: 9999 !important;
+    padding: 0 !important;
+    max-width: 420px !important;
+    width: auto !important;
+    pointer-events: none !important;
+  }
+
+  .toaster.group > * {
+    pointer-events: auto !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* Mobile Responsive Toast Styling */
+  @media (max-width: 640px) {
+    .toaster.group {
+      top: 12px !important;
+      right: 12px !important;
+      left: 12px !important;
+      max-width: none !important;
+    }
+  }
+
+  /* Breadcrumb Navigation Styles - Following Guidelines */
+  .breadcrumb-nav {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .breadcrumb-nav a {
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .breadcrumb-nav a:hover {
+    color: var(--color-primary);
+  }
+
+  .breadcrumb-separator {
+    margin: 0 8px;
+    color: var(--color-muted-foreground);
+    font-weight: normal;
+  }
+
+  .breadcrumb-home-icon {
+    color: var(--color-muted-foreground);
+    transition: color 0.2s ease;
+  }
+
+  .breadcrumb-home-icon:hover {
+    color: var(--color-primary);
+  }
+
+  /* Premium Gradient Upgrade Tag - Gold/Amber Theme */
+  .bg-premium-gradient {
+    background: linear-gradient(
+      135deg,
+      var(--color-premium-start) 0%,
+      var(--color-premium-middle) 50%,
+      var(--color-premium-end) 100%
+    );
+    color: var(--color-premium-text);
+    border: 1px solid var(--color-premium-border);
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.25);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bg-premium-gradient::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    animation: shimmer 2s infinite;
+  }
+
+  .bg-premium-gradient:hover {
+    background: linear-gradient(
+      135deg,
+      var(--color-premium-middle) 0%,
+      var(--color-premium-end) 50%,
+      var(--color-premium-start) 100%
+    );
+    box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+    transform: translateY(-1px);
+  }
+
+  /* NEW Gradient Tag - Purple/Violet Theme */
+  .bg-new-gradient {
+    background: linear-gradient(
+      135deg,
+      var(--color-new-start) 0%,
+      var(--color-new-middle) 50%,
+      var(--color-new-end) 100%
+    );
+    color: var(--color-new-text);
+    border: 1px solid var(--color-new-border);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.25);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bg-new-gradient::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    animation: shimmer 2s infinite;
+  }
+
+  .bg-new-gradient:hover {
+    background: linear-gradient(
+      135deg,
+      var(--color-new-middle) 0%,
+      var(--color-new-end) 50%,
+      var(--color-new-start) 100%
+    );
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+    transform: translateY(-1px);
+  }
+
+  /* Gradient backgrounds for special elements */
+  .bg-gradient-custom {
+    background: linear-gradient(90deg, #00d2ff 0%, #3b82f6 100%);
+  }
+
+  .bg-gradient-card {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(248, 250, 252, 0.95) 100%
+    );
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  .dark .bg-gradient-card {
+    background: linear-gradient(
+      135deg,
+      rgba(30, 41, 59, 0.9) 0%,
+      rgba(51, 65, 85, 0.95) 100%
+    );
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .bg-gradient-purple-brand {
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  }
+
+  .gradient-border-purple-pink {
+    border: 3px solid transparent;
+    background: linear-gradient(white, white) padding-box,
+      linear-gradient(
+          var(--angle, 0deg),
+          #8b5cf6,
+          #fef3c7,
+          #ec4899,
+          #d946ef,
+          #8b5cf6
+        )
+        border-box;
+    animation: rotate-gradient 8s linear infinite;
+  }
+
+  .dark .gradient-border-purple-pink {
+    background: linear-gradient(#1e293b, #1e293b) padding-box,
+      linear-gradient(
+          var(--angle, 0deg),
+          #a78bfa,
+          #fef3c7,
+          #f472b6,
+          #e879f9,
+          #a78bfa
+        )
+        border-box;
+    animation: rotate-gradient 8s linear infinite;
+  }
+
+  @keyframes rotate-gradient {
+    0% {
+      --angle: 0deg;
+    }
+    100% {
+      --angle: 360deg;
+    }
+  }
+
+  @property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  @keyframes slideInRight {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideOutRight {
+    0% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+
+  /* ULTIMATE table blue rectangle removal - FINAL SOLUTION */
+
+  /* Prevent ALL table elements from being focusable except interactive ones */
+  table,
+  table
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header),
+  tbody,
+  tbody
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header),
+  thead,
+  thead
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header),
+  tr,
+  tr
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header),
+  td,
+  td
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header),
+  th:not([data-sortable]):not(.sortable-header),
+  th
+    *:not(input):not(button):not([role="checkbox"]):not([type="checkbox"]):not(
+      [data-sortable]
+    ):not(.sortable-header) {
+    outline: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-focus-ring-color: transparent !important;
+    -webkit-tap-highlight-color: transparent !important;
+    pointer-events: none !important;
+  }
+
+  /* Re-enable pointer events for interactive elements */
+  table input,
+  table button,
+  table [role="checkbox"],
+  table [type="checkbox"],
+  table a,
+  table [tabindex],
+  table [onclick],
+  table [data-sortable],
+  table .sortable-header,
+  th[data-sortable],
+  th.sortable-header {
+    pointer-events: auto !important;
+  }
+
+  /* Remove all possible focus states from table elements */
+  table:focus,
+  table *:focus,
+  tbody:focus,
+  tbody *:focus,
+  thead:focus,
+  thead *:focus,
+  tr:focus,
+  tr *:focus,
+  td:focus,
+  td *:focus,
+  th:focus,
+  th *:focus,
+  table:focus-visible,
+  table *:focus-visible,
+  tbody:focus-visible,
+  tbody *:focus-visible,
+  thead:focus-visible,
+  thead *:focus-visible,
+  tr:focus-visible,
+  tr *:focus-visible,
+  td:focus-visible,
+  td *:focus-visible,
+  th:focus-visible,
+  th *:focus-visible,
+  table:active,
+  table *:active,
+  tbody:active,
+  tbody *:active,
+  thead:active,
+  thead *:active,
+  tr:active,
+  tr *:active,
+  td:active,
+  td *:active,
+  th:active,
+  th *:active {
+    outline: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: inherit !important;
+    border-color: inherit !important;
+    -webkit-focus-ring-color: transparent !important;
+    -webkit-tap-highlight-color: transparent !important;
+  }
+
+  /* Prevent browser selection highlighting on table structure */
+  table,
+  tbody,
+  thead,
+  tr,
+  td,
+  th:not([data-sortable]):not(.sortable-header) {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+    -webkit-touch-callout: none !important;
+    -webkit-highlight: none !important;
+    -webkit-user-focus: ignore !important;
+    -moz-user-focus: ignore !important;
+  }
+
+  /* Allow sortable headers to be interactive */
+  th[data-sortable],
+  th.sortable-header {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+  }
+
+  /* Force table container to never be focusable but allow sortable headers */
+  table:not(:has([data-sortable])) {
+    pointer-events: none !important;
+    -webkit-user-focus: ignore !important;
+    -moz-user-focus: ignore !important;
+  }
+
+  /* Re-enable for interactive content */
+  table input,
+  table button,
+  table [role="button"],
+  table [role="checkbox"],
+  table [type="checkbox"],
+  table a,
+  table select,
+  table textarea {
+    pointer-events: auto !important;
+    -webkit-user-focus: normal !important;
+    -moz-user-focus: normal !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    user-select: text !important;
+  }
+
+  /* Allow text selection within specific elements but prevent structure selection */
+  td span,
+  td div,
+  th span,
+  th div,
+  td p,
+  th p {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    user-select: text !important;
+  }
+
+  /* Exception: Allow checkbox functionality */
+  input[type="checkbox"],
+  [role="checkbox"] {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+    outline: none !important;
+  }
+
+  /* SPECIFIC STYLING FOR DATA TABLE AND TABLE HEADER CHECKBOXES ONLY */
+
+  /* Table checkboxes - default/unchecked state: light blue border and white background */
+  table
+    [data-slot="checkbox"]:not([data-state="checked"]):not(
+      [data-state="indeterminate"]
+    ) {
+    border: 1px solid #93c5fd !important; /* light blue border */
+    background-color: white !important;
+    border-radius: 3px !important; /* subtle rounded corners */
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* Table checkboxes - hover state */
+  table
+    [data-slot="checkbox"]:not([data-state="checked"]):not(
+      [data-state="indeterminate"]
+    ):hover {
+    border-color: #60a5fa !important; /* slightly darker blue on hover */
+  }
+
+  /* Table checkboxes - checked state: blue background with white checkmark */
+  table [data-slot="checkbox"][data-state="checked"] {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    color: white !important;
+    border-radius: 3px !important; /* subtle rounded corners */
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* Table checkbox indicators when checked */
+  table
+    [data-slot="checkbox"][data-state="checked"]
+    [data-slot="checkbox-indicator"] {
+    color: white !important;
+  }
+
+  /* Table checkboxes - indeterminate state: blue background */
+  table [data-slot="checkbox"][data-state="indeterminate"] {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    color: white !important;
+    border-radius: 3px !important; /* subtle rounded corners */
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* Table checkbox indeterminate indicators */
+  table
+    [data-slot="checkbox"][data-state="indeterminate"]
+    [data-slot="checkbox-indicator"] {
+    color: white !important;
+  }
+
+  /* Remove any browser default blue selection/highlight */
+  ::selection {
+    background: transparent !important;
+  }
+
+  ::-moz-selection {
+    background: transparent !important;
+  }
+
+  /* Prevent dragging on table elements */
+  table,
+  tbody,
+  thead,
+  tr,
+  td,
+  th {
+    -webkit-user-drag: none !important;
+    -khtml-user-drag: none !important;
+    -webkit-user-drag: none !important;
+    -moz-user-drag: none !important;
+    -o-user-drag: none !important;
+  }
+
+  /* Custom Time Picker Scrollbar Hiding */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Filter row specific white background enforcement */
+  .filter-input-white,
+  .filter-input-white:focus,
+  .filter-input-white:hover,
+  .filter-input-white:active,
+  .filter-input-white[value]:not([value=""]) {
+    background-color: white !important;
+    background: white !important;
+  }
+
+  .filter-select-white,
+  .filter-select-white:focus,
+  .filter-select-white:hover,
+  .filter-select-white:active,
+  .filter-select-white[data-state="open"],
+  .filter-select-white[aria-expanded="true"] {
+    background-color: white !important;
+    background: white !important;
+  }
+
+  /* Dark mode overrides for filter fields */
+  .dark .filter-input-white,
+  .dark .filter-input-white:focus,
+  .dark .filter-input-white:hover,
+  .dark .filter-input-white:active,
+  .dark .filter-input-white[value]:not([value=""]) {
+    background-color: white !important;
+    background: white !important;
+    color: #1f2937 !important;
+  }
+
+  .dark .filter-select-white,
+  .dark .filter-select-white:focus,
+  .dark .filter-select-white:hover,
+  .dark .filter-select-white:active,
+  .dark .filter-select-white[data-state="open"],
+  .dark .filter-select-white[aria-expanded="true"] {
+    background-color: white !important;
+    background: white !important;
+    color: #1f2937 !important;
+  }
+
+  /* Light grey scrollbar styling */
+  .sidebar-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #d1d5db #f9fafb;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar-track {
+    background: #f9fafb;
+    border-radius: 3px;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar-thumb {
+    background-color: #d1d5db;
+    border-radius: 3px;
+    transition: background-color 0.2s ease;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar-thumb:hover {
+    background-color: #9ca3af;
+  }
+
+  .dark .sidebar-scroll {
+    scrollbar-color: #4b5563 #1f2937;
+  }
+
+  .dark .sidebar-scroll::-webkit-scrollbar-track {
+    background: #1f2937;
+  }
+
+  .dark .sidebar-scroll::-webkit-scrollbar-thumb {
+    background-color: #4b5563;
+  }
+
+  .dark .sidebar-scroll::-webkit-scrollbar-thumb:hover {
+    background-color: #6b7280;
+  }
+
+  /* Dialog close button rounded border styling - Like table action buttons */
+  .dialog-with-rounded-close [data-dialog-close] {
+    border-radius: 8px !important;
+    border: 1px solid #d1d5db !important;
+    background-color: white !important;
+    backdrop-filter: none !important;
+    color: #6b7280 !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .dialog-with-rounded-close [data-dialog-close]:hover {
+    background-color: #f9fafb !important;
+    border-color: #9ca3af !important;
+    color: #374151 !important;
+    transform: scale(1.05) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  }
+
+  /* Alternative selector in case the data attribute is different */
+  .dialog-with-rounded-close button[type="button"]:has(svg) {
+    border-radius: 8px !important;
+    border: 1px solid #d1d5db !important;
+    background-color: white !important;
+    backdrop-filter: none !important;
+    color: #6b7280 !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .dialog-with-rounded-close button[type="button"]:has(svg):hover {
+    background-color: #f9fafb !important;
+    border-color: #9ca3af !important;
+    color: #374151 !important;
+    transform: scale(1.05) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* ========================================
+   FINAL OVERRIDE: ENABLE TEXT SELECTION IN ALL INPUT/TEXTAREA FIELDS
+   ======================================== */
+
+/* CRITICAL: Force enable text selection for ALL input and textarea elements */
+input,
+textarea,
+input[type],
+textarea[class],
+div input,
+div textarea,
+form input,
+form textarea,
+* input,
+* textarea,
+html input,
+html textarea,
+body input,
+body textarea {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+  -webkit-user-focus: normal !important;
+  -moz-user-focus: normal !important;
+  -webkit-touch-callout: default !important;
+  -webkit-highlight: auto !important;
+}
+
+/* FINAL OVERRIDE: Ensure ALL floating components have text selection */
+[class*="floating"] input,
+[class*="floating"] textarea,
+[class*="Floating"] input,
+[class*="Floating"] textarea,
+.floating-input input,
+.floating-textarea textarea,
+.floating-input,
+.floating-textarea {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+  -webkit-user-focus: normal !important;
+  -moz-user-focus: normal !important;
+  -webkit-touch-callout: default !important;
+}
+
+/* ULTRA HIGH SPECIFICITY: Override any existing restrictions */
+html body * input,
+html body * textarea,
+html body div * input,
+html body div * textarea,
+html body form * input,
+html body form * textarea {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+  -webkit-user-focus: normal !important;
+  -moz-user-focus: normal !important;
+  -webkit-touch-callout: default !important;
+}
+
+/* FORCE ENABLE: All states of input/textarea */
+input:hover,
+input:focus,
+input:active,
+input:focus-visible,
+textarea:hover,
+textarea:focus,
+textarea:active,
+textarea:focus-visible {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+}
+
+/* ABSOLUTE FINAL OVERRIDE: Any element with these specific classes */
+.peer,
+.peer:focus,
+.peer:hover,
+.peer:active {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+}
+
+/* Remove any JavaScript event blocking for text selection */
+input,
+textarea {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+}
+
+/* Enable contenteditable */
+[contenteditable="true"],
+[contenteditable] {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+}
+
+/* MAXIMUM PRIORITY: Specific class for text selection */
+.text-selection-enabled,
+input.text-selection-enabled,
+textarea.text-selection-enabled,
+.text-selection-enabled:focus,
+.text-selection-enabled:hover,
+.text-selection-enabled:active {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+  -webkit-user-focus: normal !important;
+  -moz-user-focus: normal !important;
+  -webkit-touch-callout: default !important;
+  -webkit-highlight: auto !important;
+}
+
+/* ========================================
+   LIGHT BLUE TEXT SELECTION HIGHLIGHTING FOR INPUT/TEXTAREA
+   ======================================== */
+
+/* Enable light blue text selection highlighting for all input and textarea elements */
+input::selection,
+textarea::selection,
+input[type]::selection,
+textarea[class]::selection,
+div input::selection,
+div textarea::selection,
+form input::selection,
+form textarea::selection,
+* input::selection,
+* textarea::selection,
+html input::selection,
+html textarea::selection,
+body input::selection,
+body textarea::selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Mozilla Firefox selection highlighting */
+input::-moz-selection,
+textarea::-moz-selection,
+input[type]::-moz-selection,
+textarea[class]::-moz-selection,
+div input::-moz-selection,
+div textarea::-moz-selection,
+form input::-moz-selection,
+form textarea::-moz-selection,
+* input::-moz-selection,
+* textarea::-moz-selection,
+html input::-moz-selection,
+html textarea::-moz-selection,
+body input::-moz-selection,
+body textarea::-moz-selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Floating component specific selection highlighting */
+[class*="floating"] input::selection,
+[class*="floating"] textarea::selection,
+[class*="Floating"] input::selection,
+[class*="Floating"] textarea::selection,
+.floating-input input::selection,
+.floating-textarea textarea::selection,
+.floating-input::selection,
+.floating-textarea::selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Mozilla Firefox - floating components */
+[class*="floating"] input::-moz-selection,
+[class*="floating"] textarea::-moz-selection,
+[class*="Floating"] input::-moz-selection,
+[class*="Floating"] textarea::-moz-selection,
+.floating-input input::-moz-selection,
+.floating-textarea textarea::-moz-selection,
+.floating-input::-moz-selection,
+.floating-textarea::-moz-selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Text selection enabled class */
+.text-selection-enabled::selection,
+input.text-selection-enabled::selection,
+textarea.text-selection-enabled::selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Mozilla Firefox - text selection enabled class */
+.text-selection-enabled::-moz-selection,
+input.text-selection-enabled::-moz-selection,
+textarea.text-selection-enabled::-moz-selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Dark mode text selection highlighting */
+.dark input::selection,
+.dark textarea::selection,
+.dark input[type]::selection,
+.dark textarea[class]::selection,
+.dark div input::selection,
+.dark div textarea::selection,
+.dark form input::selection,
+.dark form textarea::selection,
+.dark * input::selection,
+.dark * textarea::selection {
+  background-color: #1e3a8a !important; /* Darker blue - blue-800 */
+  color: #dbeafe !important; /* Light blue text - blue-100 */
+}
+
+/* Dark mode Mozilla Firefox */
+.dark input::-moz-selection,
+.dark textarea::-moz-selection,
+.dark input[type]::-moz-selection,
+.dark textarea[class]::-moz-selection,
+.dark div input::-moz-selection,
+.dark div textarea::-moz-selection,
+.dark form input::-moz-selection,
+.dark form textarea::-moz-selection,
+.dark * input::-moz-selection,
+.dark * textarea::-moz-selection {
+  background-color: #1e3a8a !important; /* Darker blue - blue-800 */
+  color: #dbeafe !important; /* Light blue text - blue-100 */
+}
+
+/* Ultra-high specificity for any stubborn elements */
+html body div form input::selection,
+html body div form textarea::selection,
+html body * input::selection,
+html body * textarea::selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* Ultra-high specificity Mozilla Firefox */
+html body div form input::-moz-selection,
+html body div form textarea::-moz-selection,
+html body * input::-moz-selection,
+html body * textarea::-moz-selection {
+  background-color: #dbeafe !important; /* Light blue - blue-100 */
+  color: #1e40af !important; /* Dark blue text - blue-800 */
+}
+
+/* ========================================
+   FIX: Popup Dropdown Z-Index Issues
+   ======================================== */
+
+/* Ensure all dropdown menus, select options, popovers, and overlay elements 
+   within high z-index popups are properly visible */
+
+/* Fix for FloatingSelect and regular Select components within popups */
+.z-\[9999\] [data-radix-select-content],
+.z-\[9999\] [data-radix-dropdown-menu-content],
+.z-\[9999\] [data-radix-popover-content],
+.z-\[9999\] [data-radix-tooltip-content],
+.z-\[9999\] [data-radix-hover-card-content],
+.z-\[9999\] [data-radix-context-menu-content],
+.z-\[9999\] [data-radix-menubar-content],
+.z-\[9999\] [data-radix-navigation-menu-content] {
+  z-index: 10000 !important;
+}
+
+/* Generic high z-index for any overlay content within popups */
+div[style*="z-index: 9999"] [data-radix-select-content],
+div[style*="z-index: 9999"] [data-radix-dropdown-menu-content],
+div[style*="z-index: 9999"] [data-radix-popover-content],
+div[style*="z-index: 9999"] [data-radix-tooltip-content],
+div[style*="z-index: 9999"] [data-radix-hover-card-content],
+div[style*="z-index: 9999"] [data-radix-context-menu-content],
+div[style*="z-index: 9999"] [data-radix-menubar-content],
+div[style*="z-index: 9999"] [data-radix-navigation-menu-content] {
+  z-index: 10000 !important;
+}
+
+/* Specific fix for Select dropdown content */
+[data-radix-select-content] {
+  z-index: 10000 !important;
+}
+
+/* Fix for Popover components */
+[data-radix-popover-content] {
+  z-index: 10000 !important;
+}
+
+/* Fix for DropdownMenu components */
+[data-radix-dropdown-menu-content] {
+  z-index: 10000 !important;
+}
+
+/* Fix for Command components (used in some select implementations) */
+[data-radix-command-list],
+[data-radix-command-content] {
+  z-index: 10000 !important;
+}
+
+/* Portal containers that might contain dropdown content */
+[data-radix-portal] {
+  z-index: 10000 !important;
+}
+
+/* Additional safety for any overlay within a high z-index container */
+.fixed[class*="z-[9999]"] ~ [data-radix-portal],
+.fixed[class*="z-[9999]"] ~ [data-radix-portal] *,
+body > [data-radix-portal] {
+  z-index: 10000 !important;
+}
+
+/* Ensure FloatingSelect specifically works in popups */
+.floating-select [data-radix-select-content],
+[class*="floating"] [data-radix-select-content] {
+  z-index: 10000 !important;
+}
+
+/* High priority fix for select viewport */
+[data-radix-select-viewport] {
+  z-index: inherit !important;
+}
+
+/* Ensure select items are properly visible */
+[data-radix-select-item] {
+  z-index: inherit !important;
+}

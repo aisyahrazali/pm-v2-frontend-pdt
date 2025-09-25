@@ -1,0 +1,242 @@
+{
+  "dashboard": {
+    "pageTitle": "Dashboard",
+    "welcomeBanner": {
+      "lastUpdated": "Last Updated",
+      "today": "Today",
+      "totalUnits": "Total Units",
+      "occupancyRate": "Occupancy Rate",
+      "activationRate": "Activation Rate",
+      "defaulters": "Defaulters"
+    },
+    "systemOverview": {
+      "title": "System Settings",
+      "building": {
+        "title": "Building",
+        "description": "Profile Completion"
+      },
+      "developer": {
+        "title": "Developer",
+        "description": "Pending Keys"
+      },
+      "management": {
+        "title": "Management",
+        "description": "Pending Approvals"
+      },
+      "facility": {
+        "title": "Facility",
+        "description": "Utilization Rate"
+      },
+      "event": {
+        "title": "Event",
+        "description": "Upcoming Events"
+      },
+      "emergency": {
+        "title": "Emergency",
+        "description": "Roll Call Status"
+      },
+      "community": {
+        "title": "Community",
+        "description": "Active Feedback"
+      },
+      "role": {
+        "title": "Role",
+        "description": "Active Roles"
+      },
+      "reports": {
+        "title": "Reports",
+        "description": "Monthly Reports"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Configuration"
+      }
+    }
+  },
+  "building": "Building",
+  "buildingManagement": "Building Management",
+  "site": "Site",
+  "block": "Block",
+  "unit": "Unit",
+  "zone": "Zone",
+  "resident": "Resident",
+  "developer": "Developer",
+  "keyCollection": "Key Collection",
+  "defectManagement": "Defect Management",
+  "developerAppointment": "Developer Appointment",
+  "management": "Management",
+  "e-info": "E-Info",
+  "e-document": "E-Document",
+  "e-contact": "E-Contact",
+  "e-form": "E-Form",
+  "e-polling": "E-Polling",
+  "facility": "Facility",
+  "manageFacility": "Manage Facility",
+  "bookings": "Bookings",
+  "event": "Event",
+  "emergency": "Emergency",
+  "emergencyManagement": "Emergency Management",
+  "rollCall": "Roll Call",
+  "emergencyEventHistory": "Emergency Event History",
+  "panicButton": "Panic Button",
+  "community": "Community",
+  "communityManagement": "Community Management",
+  "feedback/inquiry": "Feedback/Inquiry",
+  "discussion": "Discussion",
+  "role": "Role",
+  "roleManagement": "Role Management",
+  "security": "Security",
+  "committee": "Committee",
+  "reports": "Reports",
+  "reportsAnalytics": "Reports Analytics",
+  "generalReports": "General Reports",
+  "auditTrail": "Audit Trail",
+  "securityCallLogs": "Security Call Logs",
+  "settings": "Settings",
+  "systemSettings": {
+    "title": "System Settings",
+    "description": "Configure greeting messages, module settings, and system holidays",
+    "greetingMessage": {
+      "title": "Greeting Message",
+      "description": "Configure welcome messages and notifications for residents"
+    },
+    "moduleSettings": {
+      "title": "Module Settings",
+      "description": "Enable/disable modules and configure system-wide settings"
+    },
+    "workAndPublicHolidays": {
+      "title": "Work & Public Holidays",
+      "description": "Manage holiday calendar and working day schedules"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "Language & Localization",
+        "subTitle": "Application Language",
+        "description": "Select your preferred language for the application interface. Changes will take effect immediately.",
+        "message": "Your language preference will be saved and applied automatically on future visits."
+      }
+    }
+  },
+  "greetingMessage": "Greeting Message",
+  "moduleSettings": "Module Settings",
+  "work&publicHolidays": "Work & Public Holidays",
+  "e-billing": "E-Billing",
+  "tenants": "Tenants",
+  "visitors": "Visitors",
+  "accessControl": "Access Control",
+  "maintenance": "Maintenance",
+  "commercial": "Commercial",
+  "parking": "Parking",
+  "library": "Library",
+  "hrServices": "HR Services",
+  "analytics": "Analytics",
+  "adminPortal": "Admin Portal",
+
+  "welcomeMessage": "Welcome to React and react-i18next",
+  "notificationMessage_one": "You have {{count}} new notifications",
+  "notificationMessage_other": "You have {{count}} new notifications",
+  "welcomeUserMessage": "Welcome, <1>user</1>!",
+  "admin": {
+    "admin": {
+      "pageTitle": "Admin",
+      "welcomeBanner": {
+        "lastUpdated": "Last Updated",
+        "today": "Today",
+        "totalUnits": "Total Units",
+        "occupancyRate": "Occupancy Rate",
+        "activationRate": "Activation Rate",
+        "defaulters": "Defaulters"
+      },
+      "systemOverview": {
+        "title": "System Settings",
+        "building": {
+          "title": "Building",
+          "description": "Profile Completion"
+        },
+        "developer": {
+          "title": "Developer",
+          "description": "Pending Keys"
+        },
+        "management": {
+          "title": "Management",
+          "description": "Pending Approvals"
+        },
+        "facility": {
+          "title": "Facility",
+          "description": "Utilization Rate"
+        },
+        "event": {
+          "title": "Event",
+          "description": "Upcoming Events"
+        },
+        "emergency": {
+          "title": "Emergency",
+          "description": "Roll Call Status"
+        },
+        "community": {
+          "title": "Community",
+          "description": "Active Feedback"
+        },
+        "role": {
+          "title": "Role",
+          "description": "Active Roles"
+        },
+        "reports": {
+          "title": "Reports",
+          "description": "Monthly Reports"
+        },
+        "settings": {
+          "title": "Settings",
+          "description": ""
+        }
+      }
+    },
+    "email": {
+      "menuTitle": "Email",
+      "bounceEmail": {
+        "pageTitle": "Bounce Email",
+        "listPageTitle": "Bounce Email Listings",
+        "description": "Manage bounce emails and their statuses"
+      },
+      "logEmail": {
+        "pageTitle": "Log Email",
+        "listPageTitle": "Log Email Listings",
+        "description": "View and manage email logs"
+      },
+      "template": {
+        "pageTitle": "Template",
+        "listPageTitle": "Template Listings",
+        "description": "Manage email templates"
+      }
+    }
+  },
+  "sidebar": {
+    "admin": {
+      "dashboard": "Dashboard",
+      "company": "Company",
+      "companyList": "Company List",
+      "email": "Email",
+      "bounceEmail": "Bounce Email",
+      "logEmail": "Log Email",
+      "template": "Template",
+      "moduleSettings": "Module Settings",
+      "auditTrial": "Audit Trail",
+      "adminAndUser": "Admin & User",
+      "building": {
+        "building": "Building",
+        "site": "Site",
+        "property": "Property",
+        "level": "Level",
+        "unit": "Unit"
+      }
+    },
+    "main": {
+      "dashboard": "Dashboard",
+      "building": "Building",
+      "site": "Site",
+      "property": "Property",
+      "level": "Level",
+      "unit": "Unit"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+name: Build and Deploy
+
+on:
+  push:
+    branches:
+      - staging  # Deployment branch
+
+jobs:
+  build-and-deploy:
+    runs-on: self-hosted
+    env:
+      AWS_REGION: ap-southeast-5
+      AWS_ACCOUNT_ID: 604891607500
+      ECR_REPOSITORY: pmv2/web
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set version tag
+      id: version
+      run: |
+        if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          echo "VERSION=${{ github.event.inputs.version }}" >> $GITHUB_ENV
+        else
+          TIMESTAMP=$(date +%Y%m%d%H%M%S)
+          SHORT_SHA=${GITHUB_SHA::7}
+          echo "VERSION=v$TIMESTAMP-$SHORT_SHA" >> $GITHUB_ENV
+        fi
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v3.11.1
+
+    - name: Configure AWS Credentials
+      uses: aws-actions/configure-aws-credentials@v4
+      with:
+        aws-access-key-id: ${{ secrets.ECR_PM_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.ECR_PM_SECRET_ACCESS_KEY_ID }}
+        aws-region: ${{ env.AWS_REGION }}
+
+    - name: Log in to Amazon ECR
+      uses: aws-actions/amazon-ecr-login@v2
+
+    - name: Build Docker image
+      run: |
+        IMAGE_TAG="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$ECR_REPOSITORY:$VERSION"
+        echo "IMAGE_TAG=$IMAGE_TAG" >> $GITHUB_ENV
+        docker buildx build --platform linux/arm64 -t $IMAGE_TAG . --load
+        
+    - name: Push Docker image
+      run: |
+        docker push $IMAGE_TAG
+
+    - name: Update EKS-PM Deployment File
+      run: |
+        git clone git@github.com:timeteccloud/EKS-PM.git
+        cd EKS-PM
+        sed -i "s|image: .*$|image: $IMAGE_TAG|g" SIT/pmv2-web/deploy-simple.yml
+        git config user.name "GitHub Action"
+        git config user.email "action@github.com"
+        git add .
+        git commit -m "Update PM-V2-web to $VERSION"
+        git push origin master

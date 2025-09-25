@@ -1,0 +1,21 @@
+node_modules
+npm-debug.log
+dist
+build
+Dockerfile
+docker-compose.yml
+.git
+.gitignore
+.vscode
+.env
+*.md
+*.log
+*.DS_Store
+*.swp
+.idea
+coverage
+__tests__
+
+# Ignore SSL certs if present
+*.crt
+*.key

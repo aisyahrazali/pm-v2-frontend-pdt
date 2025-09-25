@@ -1,0 +1,140 @@
+{
+  "dashboard": {
+    "pageTitle": "டேஷ்போர்ட்",
+    "welcomeBanner": {
+      "lastUpdated": "கடைசி புதுப்பிப்பு",
+      "today": "இன்று",
+      "totalUnits": "மொத்த அலகுகள்",
+      "occupancyRate": "பங்கீட்டு வீதம்",
+      "activationRate": "செயலாக்க வீதம்",
+      "defaulters": "தவறுதலர்கள்"
+    },
+    "systemOverview": {
+      "title": "கணினி அமைப்புகள்",
+      "building": {
+        "title": "கட்டிடம்",
+        "description": "சுயவிவரத்தை நிறைவு செய்யவும்"
+      },
+      "developer": {
+        "title": "உருவாக்குனர்",
+        "description": "காத்திருக்கும் விசைகள்"
+      },
+      "management": {
+        "title": "மேலாண்மை",
+        "description": "காத்திருக்கும் அங்கீகாரங்கள்"
+      },
+      "facility": {
+        "title": "வசதி",
+        "description": "பயன்பாட்டு வீதம்"
+      },
+      "event": {
+        "title": "நிகழ்வு",
+        "description": "எதிர்கால நிகழ்வுகள்"
+      },
+      "emergency": {
+        "title": "அவசர நிலை",
+        "description": "காலம் அழைப்பு நிலை"
+      },
+      "community": {
+        "title": "சமூக",
+        "description": "செயல்பாட்டு பின்னூட்டம்"
+      },
+      "role": {
+        "title": "பங்கு",
+        "description": "செயல்பாட்டு பங்குகள்"
+      },
+      "reports": {
+        "title": "அறிக்கைகள்",
+        "description": "மாதாந்திர அறிக்கைகள்"
+      },
+      "settings": {
+        "title": "அமைப்புகள்",
+        "description": "கட்டமைப்பு"
+      }
+    }
+  },
+  "building": "கட்டிடம்",
+  "buildingManagement": "கட்டிடம் மேலாண்மை",
+  "site": "தளம்",
+  "block": "தொகுதி",
+  "unit": "அலகு",
+  "zone": "பிரிவு",
+  "resident": "வாழ்வாளர்",
+  "developer": "உருவாக்குனர்",
+  "keyCollection": "சாவி சேகரிப்பு",
+  "defectManagement": "குறைபாடு மேலாண்மை",
+  "developerAppointment": "உருவாக்குனர் நியமனம்",
+  "management": "மேலாண்மை",
+  "e-info": "மின்னணு தகவல்",
+  "e-document": "மின்னணு ஆவணம்",
+  "e-contact": "மின்னணு தொடர்பு",
+  "e-form": "மின்னணு படிவம்",
+  "e-polling": "மின்னணு வாக்கெடுப்பு",
+  "facility": "வசதி",
+  "manageFacility": "வசதி மேலாண்மை",
+  "bookings": "பதிவுகள்",
+  "event": "நிகழ்வு",
+  "emergency": "அவசர நிலை",
+  "emergencyManagement": "அவசர மேலாண்மை",
+  "rollCall": "காலம் அழைப்பு",
+  "emergencyEventHistory": "அவசர நிகழ்வு வரலாறு",
+  "panicButton": "அவசர பொத்தான்",
+  "community": "சமூக",
+  "communityManagement": "சமூக மேலாண்மை",
+  "feedback/inquiry": "பின்னூட்டம் / விசாரணை",
+  "discussion": "பரிசீலனை",
+  "role": "பங்கு",
+  "roleManagement": "பங்கு மேலாண்மை",
+  "admin": "நிர்வாகி",
+  "security": "பாதுகாப்பு",
+  "committee": "குழு",
+  "reports": "அறிக்கைகள்",
+  "reportsAnalytics": "அறிக்கைகள் பகுப்பாய்வு",
+  "generalReports": "பொதுவான அறிக்கைகள்",
+  "auditTrail": "ஆடிட் தடம்",
+  "securityCallLogs": "பாதுகாப்பு அழைப்பு பதிவுகள்",
+  "settings": "அமைப்புகள்",
+  "systemSettings": {
+    "title": "கணினி அமைப்புகள்",
+    "description": "வரவேற்கும் செய்திகளை, மாட்யூல் அமைப்புகளை மற்றும் கணினி விடுமுறைகளை அமைக்கவும்",
+    "greetingMessage": {
+      "title": "வரவேற்கும் செய்தி",
+      "description": "வாழ்வாளர்களுக்கு வரவேற்கும் செய்திகளை மற்றும் அறிவிப்புகளை அமைக்கவும்"
+    },
+    "moduleSettings": {
+      "title": "மாட்யூல் அமைப்புகள்",
+      "description": "மாட்யூல்களை இயக்க/நிறுத்தவும் மற்றும் கணினி அளவிலான அமைப்புகளை அமைக்கவும்"
+    },
+    "workAndPublicHolidays": {
+      "title": "வேலை மற்றும் பொது விடுமுறைகள்",
+      "description": "விடுமுறை காலண்டர் மற்றும் வேலை நாட்களின் அட்டவணையை நிர்வகிக்கவும்"
+    },
+    "languageAndLocalization": {
+      "applicationLanguage": {
+        "title": "மொழி மற்றும் உள்ளூர் அமைப்பு",
+        "subTitle": "பயன்பாட்டு மொழி",
+        "description": "பயன்பாட்டின் மொழியை அமைக்கவும். மாற்றங்கள் உடனடியாக அமல்படுத்தப்படும்.",
+        "message": "உங்கள் மொழி விருப்பம் சேமிக்கப்படும் மற்றும் எதிர்கால பார்வைகளில் தானாகவே பயன்படுத்தப்படும்."
+      }
+    }
+  },
+  "greetingMessage": "வணக்கம் செய்தி",
+  "moduleSettings": "மாட்யூல் அமைப்புகள்",
+  "work&publicHolidays": "வேலை மற்றும் பொது விடுமுறைகள்",
+  "e-billing": "மின்னணு பில்லிங்",
+  "tenants": "வாடகையாளர்கள்",
+  "visitors": "பார்வையாளர்கள்",
+  "accessControl": "அணுகல் கட்டுப்பாடு",
+  "maintenance": "பராமரிப்பு",
+  "commercial": "வணிக",
+  "parking": "பார்க்கிங்",
+  "library": "புத்தகாலயம்",
+  "hrServices": "மனிதவள சேவைகள்",
+  "analytics": "பகுப்பாய்வு",
+  "adminPortal": "நிர்வாகி போர்டல்",
+
+  "welcomeMessage": "React மற்றும் react-i18next இல் வரவேற்கிறோம்",
+  "notificationMessage_one": "உங்களுக்கு {{count}} புதிய அறிவிப்புகள் உள்ளன",
+  "notificationMessage_other": "உங்களுக்கு {{count}} புதிய அறிவிப்புகள் உள்ளன",
+  "welcomeUserMessage": "வணக்கம், <1>பயனர்</1>!"
+}
