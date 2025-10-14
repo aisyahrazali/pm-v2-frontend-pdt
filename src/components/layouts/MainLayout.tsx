@@ -327,9 +327,50 @@ type LayoutProps = {
   breadcrumbItems?: { label: string; href?: string }[];
 };
 
-export function MainLayout({ breadcrumbItems }: LayoutProps) {
+export function MainLayout({ breadcrumbItems: providedBreadcrumbItems }: LayoutProps) {
   const location = useLocation();
   const navigate = useNavigate(); // Add the navigate hook
+
+  // Generate dynamic breadcrumbs for E-Document page
+  const breadcrumbItems = React.useMemo(() => {
+    if (location.pathname === '/management/e-document') {
+      const searchParams = new URLSearchParams(location.search);
+      const currentPath = searchParams.get('path') || '/';
+      const currentTab = searchParams.get('tab') || 'general';
+
+      const items = [{ label: 'E-Document', href: '/management/e-document' }];
+
+      // Add tab if not general
+      const tabLabels: Record<string, string> = {
+        general: 'General',
+        unit: 'Unit',
+        tenant: 'Tenant'
+      };
+
+      if (currentTab !== 'general') {
+        items.push({ label: tabLabels[currentTab] });
+      }
+
+      // Add path segments
+      if (currentPath !== '/') {
+        const pathParts = currentPath.split('/').filter(Boolean);
+        pathParts.forEach((part, index) => {
+          const pathUpToHere = '/' + pathParts.slice(0, index + 1).join('/');
+          const params = new URLSearchParams();
+          if (currentTab !== 'general') params.set('tab', currentTab);
+          params.set('path', pathUpToHere);
+          items.push({
+            label: part,
+            href: `/management/e-document?${params.toString()}`
+          });
+        });
+      }
+
+      return items;
+    }
+
+    return providedBreadcrumbItems;
+  }, [location.pathname, location.search, providedBreadcrumbItems]);
   const [sidebarOpen, setSidebarOpen] = React.useState(false);
   const [expandedModules, setExpandedModules] = React.useState<Set<string>>(new Set());
   const [sidebarCollapsed, setSidebarCollapsed] = React.useState(() => {
@@ -850,11 +891,11 @@ export function MainLayout({ breadcrumbItems }: LayoutProps) {
         <div className={`
           fixed lg:static inset-y-0 left-0 z-50 bg-white/95 backdrop-blur-xl border-r border-gray-200/50 transform transition-all duration-300 ease-in-out flex flex-col shadow-xl lg:shadow-none
           ${sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
-          ${sidebarCollapsed ? 'w-16' : 'w-80'}
+          ${sidebarCollapsed ? 'w-20' : 'w-80'}
         `}>
           {/* Sidebar header */}
-          <div className={`border-b border-gray-200/50 shrink-0 transition-all duration-300 p-4`}>
-            <div className={`flex items-center ${sidebarCollapsed ? 'justify-center' : 'justify-between'}`}>
+          <div className={`border-b border-gray-200/50 shrink-0 transition-all duration-300 p-4 h-[70px] flex items-center`}>
+            <div className={`flex items-center w-full ${sidebarCollapsed ? 'justify-center' : 'justify-between'}`}>
               {sidebarCollapsed ? (
                 <div
                   className="cursor-pointer hover:opacity-80 transition-opacity"
@@ -867,7 +908,7 @@ export function MainLayout({ breadcrumbItems }: LayoutProps) {
                   <img
                     src={logoMin}
                     alt="Logo"
-                    className="h-8 w-auto object-contain"
+                    className="h-6 w-auto object-contain"
                   />
                 </div>
               ) : (
@@ -1132,8 +1173,8 @@ export function MainLayout({ breadcrumbItems }: LayoutProps) {
         {/* Main content */}
         <div className="flex flex-col flex-1 lg:ml-0">
           {/* Top navigation - Desktop only */}
-          <div className="hidden p-4 border-b lg:block bg-white/80 backdrop-blur-md border-gray-200/50 shrink-0">
-            <div className="flex items-center justify-between">
+          <div className="hidden p-4 border-b lg:flex bg-white/80 backdrop-blur-md border-gray-200/50 shrink-0 h-[70px] items-center">
+            <div className="flex items-center justify-between w-full">
               <div className="flex items-center space-x-4">
                 <BreadcrumbNav items={breadcrumbItems} />
               </div>
@@ -1227,12 +1268,17 @@ export function MainLayout({ breadcrumbItems }: LayoutProps) {
           </div>
 
           {/* Page content */}
-          <div className="flex-1 p-4 overflow-y-auto sm:p-6">
+          <div className="flex-1 p-8 overflow-y-auto sm:p-10 lg:p-12 xl:p-16">
             <Outlet />
           </div>
         </div>
       </div>
-      <Toaster position="top-right" closeButton />
+      <Toaster
+        position="top-right"
+        closeButton
+        expand
+        visibleToasts={3}
+      />
     </div>
   );
 }

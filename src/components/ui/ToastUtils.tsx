@@ -32,26 +32,26 @@ export interface EnhancedToastOptions extends ToastOptions {
 
 // ADD/CREATE Operations
 export const crudToast = {
-  // CREATE SUCCESS - "Entity added successfully!"
+  // CREATE SUCCESS - Title: "Success", Message: "Entity has been successfully added!"
   added: (entity: string, compactView = false) => {
-    toast.success(`${entity} added successfully!`, {
-      description: compactView ? undefined : `The new ${entity.toLowerCase()} has been added with the latest information.`,
+    toast.success("Success", {
+      description: `${entity} has been successfully added!`,
       duration: 4000,
     });
   },
 
-  // UPDATE/EDIT SUCCESS - "Entity updated successfully!"
+  // UPDATE/EDIT SUCCESS - Title: "Success", Message: "Entity has been successfully updated!"
   updated: (entity: string, compactView = false) => {
-    toast.success(`${entity} updated successfully!`, {
-      description: compactView ? undefined : `${entity} has been updated with the latest information.`,
+    toast.success("Success", {
+      description: `${entity} has been successfully updated!`,
       duration: 4000,
     });
   },
 
-  // DELETE/REMOVE SUCCESS - "Entity deleted successfully!"
+  // DELETE/REMOVE SUCCESS - Title: "Success", Message: "Entity has been successfully deleted!"
   deleted: (entity: string, compactView = false) => {
-    toast.success(`${entity} deleted successfully!`, {
-      description: compactView ? undefined : `The selected ${entity.toLowerCase()} has been removed from the system.`,
+    toast.success("Success", {
+      description: `${entity} has been successfully deleted!`,
       duration: 4000,
     });
   },
@@ -59,24 +59,24 @@ export const crudToast = {
   // BULK OPERATIONS
   bulkAdded: (entity: string, count: number, compactView = false) => {
     const plural = count === 1 ? entity : `${entity}s`;
-    toast.success(`${count} ${plural} added successfully!`, {
-      description: compactView ? undefined : `${count} new ${plural.toLowerCase()} have been added with the latest information.`,
+    toast.success("Success", {
+      description: `${count} ${plural} ${count === 1 ? 'has' : 'have'} been successfully added!`,
       duration: 4000,
     });
   },
 
   bulkUpdated: (entity: string, count: number, compactView = false) => {
     const plural = count === 1 ? entity : `${entity}s`;
-    toast.success(`${count} ${plural} updated successfully!`, {
-      description: compactView ? undefined : `${count} ${plural.toLowerCase()} have been updated with the latest information.`,
+    toast.success("Success", {
+      description: `${count} ${plural} ${count === 1 ? 'has' : 'have'} been successfully updated!`,
       duration: 4000,
     });
   },
 
   bulkDeleted: (entity: string, count: number, compactView = false) => {
     const plural = count === 1 ? entity : `${entity}s`;
-    toast.success(`${count} ${plural} deleted successfully!`, {
-      description: compactView ? undefined : `The selected ${count} ${plural.toLowerCase()} have been removed from the system.`,
+    toast.success("Success", {
+      description: `${count} ${plural} ${count === 1 ? 'has' : 'have'} been successfully deleted!`,
       duration: 4000,
     });
   },
@@ -194,27 +194,27 @@ export function useToast() {
     createSuccess: (itemName = "Item") => crudToast.added(itemName),
 
     saveError: (error?: string) => showErrorToast({
-      title: "Save Failed",
+      title: "Error",
       description: error || "An error occurred while saving. Please try again."
     }),
 
     deleteError: (error?: string) => showErrorToast({
-      title: "Delete Failed",
+      title: "Error",
       description: error || "An error occurred while deleting. Please try again."
     }),
 
     networkError: () => showErrorToast({
-      title: "Network Error",
+      title: "Error",
       description: "Unable to connect to server. Please check your connection."
     }),
 
     validationWarning: (message: string) => showWarningToast({
-      title: "Validation Warning",
+      title: "Warning",
       description: message
     }),
 
     unsavedChanges: () => showWarningToast({
-      title: "Unsaved Changes",
+      title: "Warning",
       description: "You have unsaved changes. Please save before continuing."
     }),
 
@@ -225,19 +225,19 @@ export function useToast() {
 
     // Advanced toast utilities
     connectionIssue: () => showWarningToast({
-      title: "Connection Issue",
+      title: "Warning",
       description: "Connection is unstable. Some features may not work properly.",
       duration: 6000
     }),
 
     featureUpdate: (featureName: string) => showInfoToast({
-      title: "Feature Update",
+      title: "Information",
       description: `${featureName} has been updated with new functionality.`,
       duration: 5000
     }),
 
     systemMaintenance: (startTime: string) => showWarningToast({
-      title: "Scheduled Maintenance",
+      title: "Warning",
       description: `System maintenance will begin at ${startTime}. Please save your work.`,
       duration: 8000
     })
@@ -281,27 +281,27 @@ export const toastUtils = {
   createSuccess: (itemName = "Item") => crudToast.added(itemName),
 
   saveError: (error?: string) => {
-    toast.error("Save Failed", {
+    toast.error("Error", {
       description: error || "An error occurred while saving. Please try again."
     });
   },
   deleteError: (error?: string) => {
-    toast.error("Delete Failed", {
+    toast.error("Error", {
       description: error || "An error occurred while deleting. Please try again."
     });
   },
   networkError: () => {
-    toast.error("Network Error", {
+    toast.error("Error", {
       description: "Unable to connect to server. Please check your connection."
     });
   },
   validationWarning: (message: string) => {
-    toast.warning("Validation Warning", {
+    toast.warning("Warning", {
       description: message
     });
   },
   unsavedChanges: () => {
-    toast.warning("Unsaved Changes", {
+    toast.warning("Warning", {
       description: "You have unsaved changes. Please save before continuing."
     });
   },
@@ -311,19 +311,19 @@ export const toastUtils = {
     });
   },
   connectionIssue: () => {
-    toast.warning("Connection Issue", {
+    toast.warning("Warning", {
       description: "Connection is unstable. Some features may not work properly.",
       duration: 6000
     });
   },
   featureUpdate: (featureName: string) => {
-    toast.info("Feature Update", {
+    toast.info("Information", {
       description: `${featureName} has been updated with new functionality.`,
       duration: 5000
     });
   },
   systemMaintenance: (startTime: string) => {
-    toast.warning("Scheduled Maintenance", {
+    toast.warning("Warning", {
       description: `System maintenance will begin at ${startTime}. Please save your work.`,
       duration: 8000
     });

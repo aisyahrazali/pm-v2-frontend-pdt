@@ -8,7 +8,7 @@ import { ChevronLeft } from 'lucide-react';
 import { toast } from "sonner";
 import { ConfirmationModal } from '../modal/ConfirmationModal';
 import { RoleSummaryModal } from '../modal/RoleSummaryModal';
-import { EditUserRoleSidePanel } from '../components/EditUserDrawer';
+import { EditUserRolesDrawer } from '../components/EditUserRolesDrawer';
 import {
   Tooltip,
   TooltipContent,
@@ -246,7 +246,9 @@ export default function UserRolesPage({ onBack }: UserRolesPageProps) {
 
   // Handle role update submission
   const handleRoleSubmit = (roleData: any) => {
-    toast.success(`Role "${roleData.name || 'Unknown'}" has been updated successfully!`);
+    toast.success("Role updated!", {
+      description: `"${roleData.roleName || roleData.name || 'Unknown'}" has been updated successfully. All users with this role will see the updated permissions.`
+    });
     setIsEditDrawerOpen(false);
     setSelectedRoleForEdit(null);
   };
@@ -674,8 +676,8 @@ export default function UserRolesPage({ onBack }: UserRolesPageProps) {
         showSuccessToast={false}
       />
 
-      {/* Edit User Drawer */}
-      <EditUserRoleSidePanel
+      {/* Edit User Roles Drawer */}
+      <EditUserRolesDrawer
         isOpen={isEditDrawerOpen}
         onClose={() => {
           setIsEditDrawerOpen(false);
@@ -683,6 +685,7 @@ export default function UserRolesPage({ onBack }: UserRolesPageProps) {
         }}
         onSubmit={handleRoleSubmit}
         role={selectedRoleForEdit}
+        isAdminRole={false}
       />
     </div>
   );

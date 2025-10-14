@@ -54,6 +54,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
     const [isTouched, setIsTouched] = useState(false);
     const [expandedDivisions, setExpandedDivisions] = useState<string[]>([]);
     const [searchExpandedItems, setSearchExpandedItems] = useState<string[]>([]);
+    const [activeTab, setActiveTab] = useState<string>('units');
     const dropdownRef = useRef<HTMLDivElement>(null);
     const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -208,7 +209,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
 
     const handleSelectAll = () => {
       let unitValues: string[] = [];
-      
+
       // Only collect values from units (items without children)
       const collectUnitValues = (options: FloatingMultipleSelectOption[], currentDepth: number = 0) => {
         options.forEach(option => {
@@ -221,12 +222,16 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
           }
         });
       };
-      
-      collectUnitValues(filteredOptions);
-      
+
+      // Only collect from active tab
+      const activeTabOption = filteredOptions.find(opt => opt.value === activeTab);
+      if (activeTabOption?.children) {
+        collectUnitValues(activeTabOption.children);
+      }
+
       const uniqueUnitValues = [...new Set(unitValues)];
       const allSelected = uniqueUnitValues.every(val => value.includes(val));
-      
+
       if (allSelected) {
         // Deselect all filtered units
         const newValue = value.filter(v => !uniqueUnitValues.includes(v));
@@ -282,7 +287,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
       );
     };
 
-    const getTypeIcon = (type?: string) => {
+    /* const getTypeIcon = (type?: string) => {
       switch (type) {
         case 'site': return MapPin;
         case 'zone': return Grid;
@@ -294,7 +299,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
         case 'division': return Building;
         default: return Building;
       }
-    };
+    }; */
 
     const getAllChildrenValues = (option: FloatingMultipleSelectOption, currentDepth: number = 0): string[] => {
       if (!option.children || currentDepth >= maxDepth) return [];
@@ -311,7 +316,6 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
     // Enhanced recursive rendering for deep hierarchies with search highlighting and path display
     const renderHierarchicalOptions = (items: FloatingMultipleSelectOption[], depth = 0, parentPath: string[] = []) => {
       return items.map((item) => {
-        const IconComponent = getTypeIcon(item.type);
         const isManuallyExpanded = expandedDivisions.includes(item.value);
         const isSearchExpanded = searchExpandedItems.includes(item.value);
         const isExpanded = isManuallyExpanded || isSearchExpanded;
@@ -360,7 +364,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
               <div className="flex items-center space-x-3 flex-1">
                 {/* Only show checkbox for selectable units */}
                 {isSelectableUnit && (
-                  <div 
+                  <div
                     className={cn(
                       "border-2 rounded flex items-center justify-center transition-colors",
                       item.type === 'person' ? "w-3 h-3" : "w-4 h-4",
@@ -378,18 +382,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
                     )}
                   </div>
                 )}
-                
-                {item.type === 'person' && item.avatar ? (
-                  <div className="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center text-white text-xs font-medium">
-                    {item.avatar}
-                  </div>
-                ) : (
-                  <IconComponent className={cn(
-                    "text-gray-500",
-                    item.type === 'person' ? "w-4 h-4" : "w-4 h-4"
-                  )} />
-                )}
-                
+
                 <div className="flex flex-col flex-1 min-w-0">
                   <span className={cn(
                     "truncate",
@@ -629,7 +622,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
         {isOpen && (
           <div
             ref={dropdownRef}
-            className="absolute top-full left-0 right-0 z-50 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg max-h-96 overflow-hidden"
+            className="absolute top-full left-0 right-0 z-[9999] mt-1 bg-white border border-gray-200 rounded-lg shadow-lg max-h-96 overflow-hidden"
           >
             {/* Search input - NOW CONSISTENT WITH OTHER COMPONENTS */}
             <div className="p-4 border-b border-gray-100">
@@ -662,6 +655,31 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
               </div>
             </div>
 
+            {/* Tabs */}
+            <div className="flex border-b border-gray-200">
+              {options.map((topLevelOption) => {
+                const tabValue = topLevelOption.value;
+                const isActive = activeTab === tabValue;
+                return (
+                  <button
+                    key={tabValue}
+                    onClick={() => setActiveTab(tabValue)}
+                    className={cn(
+                      "flex-1 px-4 py-2.5 text-sm font-medium transition-colors relative",
+                      isActive
+                        ? "text-blue-600"
+                        : "text-gray-600 hover:text-gray-900"
+                    )}
+                  >
+                    {topLevelOption.label}
+                    {isActive && (
+                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
             {/* Select all row */}
             {showSelectAll && (
               <div className="px-4 py-2 border-b border-gray-100 bg-gray-50">
@@ -670,7 +688,7 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
                   className="flex items-center space-x-2 text-sm text-blue-600 hover:text-blue-700 transition-colors"
                 >
                   <CheckSquare className="h-4 w-4" />
-                  <span>Select All Units ({(() => {
+                  <span>Select All ({(() => {
                     let unitCount = 0;
                     const countUnits = (options: FloatingMultipleSelectOption[], currentDepth: number = 0) => {
                       options.forEach(option => {
@@ -681,7 +699,12 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
                         }
                       });
                     };
-                    countUnits(filteredOptions);
+
+                    // Count only in active tab
+                    const activeTabOptions = filteredOptions.find(opt => opt.value === activeTab);
+                    if (activeTabOptions?.children) {
+                      countUnits(activeTabOptions.children);
+                    }
                     return unitCount;
                   })()})</span>
                 </button>
@@ -690,11 +713,17 @@ const FloatingMultipleSelect = forwardRef<HTMLDivElement, FloatingMultipleSelect
 
             {/* Options container */}
             <div className="max-h-64 overflow-y-auto">
-              {groupedOptions ? (
-                renderGroupedOptions()
-              ) : (
-                renderHierarchicalOptions(filteredOptions, 0, [])
-              )}
+              {(() => {
+                // Find the active tab's options
+                const activeTabOption = filteredOptions.find(opt => opt.value === activeTab);
+                const activeOptions = activeTabOption?.children || [];
+
+                return groupedOptions ? (
+                  renderGroupedOptions()
+                ) : (
+                  renderHierarchicalOptions(activeOptions, 0, [])
+                );
+              })()}
             </div>
           </div>
         )}

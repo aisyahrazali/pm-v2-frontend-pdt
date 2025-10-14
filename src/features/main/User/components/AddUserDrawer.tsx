@@ -208,22 +208,6 @@ export function AddUserDrawer({
     { value: "other", label: "Other ID" },
   ];
 
-  // Tags options for all user types
-  const tagOptions = [
-    { value: "vip", label: "VIP" },
-    { value: "premium", label: "Premium Member" },
-    { value: "long-term", label: "Long-term Resident" },
-    { value: "new-resident", label: "New Resident" },
-    { value: "business-owner", label: "Business Owner" },
-    { value: "investor", label: "Property Investor" },
-    { value: "student", label: "Student" },
-    { value: "senior-citizen", label: "Senior Citizen" },
-    { value: "family", label: "Family" },
-    { value: "single", label: "Single" },
-    { value: "corporate", label: "Corporate" },
-    { value: "temporary", label: "Temporary Stay" },
-  ];
-
   // Property Unit options - Hierarchical structure: Properties → Levels → Units
   const propertyUnitOptions = [
     {

@@ -1101,35 +1101,52 @@
     color: var(--color-toast-info-accent) !important;
   }
 
-  /* Toast Text Content Styling */
+  /* Toast Text Content Styling - Ensure all text is always visible */
   [data-sonner-toast] [data-title] {
     font-weight: 600 !important;
     font-size: 14px !important;
     line-height: 1.4 !important;
     margin: 0 !important;
     padding: 0 !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
   }
 
   [data-sonner-toast] [data-description] {
     font-weight: 400 !important;
     font-size: 13px !important;
     line-height: 1.4 !important;
-    margin: 0px 0 0 0 !important;
+    margin: 2px 0 0 0 !important;
     padding: 0 !important;
+    display: block !important;
+    visibility: visible !important;
     opacity: 0.9 !important;
   }
 
-  /* Text container alignment */
+  /* Text container alignment - Ensure all toast content is visible */
   [data-sonner-toast] > div:last-child {
     display: flex !important;
     flex-direction: column !important;
     justify-content: flex-start !important;
     flex: 1 !important;
+    min-width: 0 !important;
+    overflow: visible !important;
   }
 
   /* Left-align text when no description */
   [data-sonner-toast]:not(:has([data-description])) > div:last-child {
     justify-content: flex-start !important;
+    overflow: visible !important;
+  }
+
+  /* Ensure all toast instances are fully visible */
+  [data-sonner-toast] {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100% !important;
+    min-height: auto !important;
   }
 
   /* Sonner Toaster Container - Top Right Position */
@@ -1146,7 +1163,36 @@
 
   .toaster.group > * {
     pointer-events: auto !important;
-    margin-bottom: 8px !important;
+  }
+
+  /* Ensure toast visibility without interfering with default spacing */
+  .toaster.group [data-sonner-toast] {
+    opacity: 1 !important;
+  }
+
+  /* Fix Sonner toast spacing - Neutralize default block margins inside toasts */
+  [data-sonner-toast] h1,
+  [data-sonner-toast] h2,
+  [data-sonner-toast] h3,
+  [data-sonner-toast] h4,
+  [data-sonner-toast] h5,
+  [data-sonner-toast] h6,
+  [data-sonner-toast] p,
+  [data-sonner-toast] [data-title],
+  [data-sonner-toast] [data-description] {
+    margin: 0 !important;
+  }
+
+  /* Ensure toast container respects custom spacing */
+  [data-sonner-toaster] {
+    --gap: 12px;
+    --offset: 20px;
+  }
+
+  /* Remove any inherited margins from toast items */
+  [data-sonner-toast] {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
   }
 
   /* Mobile Responsive Toast Styling */

@@ -12,6 +12,7 @@ import {
 import { AddUserDrawer } from '../components/AddUserDrawer';
 import { ImportDrawer } from '../components/ImportDrawer';
 import { ConfirmationModal } from '../modal/ConfirmationModal';
+import { UserDetailsPage } from './UserDetailsPage';
 import {
   Plus,
   Settings,
@@ -40,6 +41,16 @@ interface UserData {
   relationship: string;
   tags?: string[];
   statusDate: string;
+  // Multiple units support
+  units?: Array<{
+    unitNumber: string;
+    blockTower: string;
+    property: string;
+    relationship: string;
+    moveInDate: string;
+    status: string;
+    isPrimary?: boolean;
+  }>;
 }
 
 export default function UserPage() {
@@ -54,6 +65,11 @@ export default function UserPage() {
   // Drawer state management
   const [isAddUserDrawerOpen, setIsAddUserDrawerOpen] = useState(false);
   const [isImportDrawerOpen, setIsImportDrawerOpen] = useState(false);
+
+  // User details page state
+  const [selectedUser, setSelectedUser] = useState<UserData | null>(null);
+  const [selectedUserType, setSelectedUserType] = useState<'user' | 'tenant' | 'occupant'>('user');
+  const [showUserDetails, setShowUserDetails] = useState(false);
 
   // Delete confirmation modal state
   const [deleteConfirmationState, setDeleteConfirmationState] = useState<{
@@ -85,7 +101,36 @@ export default function UserPage() {
       lastLogin: '2024-06-10 09:30 AM',
       relationship: 'Owner',
       tags: ['VIP', 'Committee Member'],
-      statusDate: '2023-01-10'
+      statusDate: '2023-01-10',
+      units: [
+        {
+          unitNumber: 'A-15-02',
+          blockTower: 'Block A',
+          property: 'Pavilion Residences',
+          relationship: 'Owner',
+          moveInDate: '2023-01-10',
+          status: 'Active',
+          isPrimary: true
+        },
+        {
+          unitNumber: 'B-08-05',
+          blockTower: 'Block B',
+          property: 'Pavilion Residences',
+          relationship: 'Investment',
+          moveInDate: '2023-06-15',
+          status: 'Active',
+          isPrimary: false
+        },
+        {
+          unitNumber: 'C-12-08',
+          blockTower: 'Block C',
+          property: 'Pavilion Residences',
+          relationship: 'Investment',
+          moveInDate: '2024-01-20',
+          status: 'Active',
+          isPrimary: false
+        }
+      ]
     },
     {
       id: 'user-2',
@@ -213,6 +258,14 @@ export default function UserPage() {
 
   const handleViewUser = (userData: any, type: string) => {
     console.log('View user:', userData, type);
+    setSelectedUser(userData);
+    setSelectedUserType(type as 'user' | 'tenant' | 'occupant');
+    setShowUserDetails(true);
+  };
+
+  const handleBackToUserList = () => {
+    setShowUserDetails(false);
+    setSelectedUser(null);
   };
 
   const handleEditUser = (userData: UserData) => {
@@ -335,8 +388,7 @@ export default function UserPage() {
         );
       },
       filterType: 'text',
-      filterPlaceholder: 'Search names...',
-      width: '200px'
+      filterPlaceholder: 'Search names...'
     },
     {
       key: 'role',
@@ -379,8 +431,7 @@ export default function UserPage() {
         { value: 'Master Tenant', label: 'Master Tenant' },
         { value: 'Tenant Member', label: 'Tenant Member' },
         { value: 'Record Only', label: 'Record Only' },
-      ],
-      width: '140px'
+      ]
     },
     {
       key: 'email',
@@ -419,8 +470,7 @@ export default function UserPage() {
         );
       },
       filterType: 'text',
-      filterPlaceholder: 'Search contact...',
-      width: '250px'
+      filterPlaceholder: 'Search contact...'
     },
     {
       key: 'unit',
@@ -435,8 +485,7 @@ export default function UserPage() {
         </div>
       ),
       filterType: 'text',
-      filterPlaceholder: 'Search units...',
-      width: '140px'
+      filterPlaceholder: 'Search units...'
     },
     {
       key: 'tags',
@@ -461,8 +510,7 @@ export default function UserPage() {
         </div>
       ),
       filterType: 'text',
-      filterPlaceholder: 'Search tags...',
-      width: '160px'
+      filterPlaceholder: 'Search tags...'
     },
     {
       key: 'status',
@@ -501,8 +549,7 @@ export default function UserPage() {
         { value: 'Pending', label: 'Pending' },
         { value: 'Deactivated', label: 'Deactivated' },
         { value: 'Defaulter', label: 'Defaulter' },
-      ],
-      width: '120px'
+      ]
     },
     {
       key: 'statusDate',
@@ -515,10 +562,20 @@ export default function UserPage() {
         </div>
       ),
       filterType: 'text',
-      filterPlaceholder: 'Search dates...',
-      width: '130px'
+      filterPlaceholder: 'Search dates...'
     },
   ];
+
+  // Show UserDetailsPage if a user is selected
+  if (showUserDetails && selectedUser) {
+    return (
+      <UserDetailsPage
+        userData={selectedUser}
+        userType={selectedUserType}
+        onBack={handleBackToUserList}
+      />
+    );
+  }
 
   return (
     <div className="space-y-6">
@@ -610,7 +667,7 @@ export default function UserPage() {
         data={users}
         columns={userColumns}
         actions={{
-          view: (row) => handleViewUser(row, 'resident'),
+          view: (row) => handleViewUser(row, 'user'),
           edit: handleEditUser,
           delete: handleDeleteUser,
         }}

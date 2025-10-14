@@ -56,6 +56,7 @@ const CommunityManagementPage = lazy(() => import('../features/main/Community/pa
 const FeedbackInquiryPage = lazy(() => import('../features/main/Community/pages/FeedbackInquiryPage'));
 const DiscussionPage = lazy(() => import('../features/main/Community/pages/DiscussionPage'));
 const AdminPage = lazy(() => import('../features/main/User/pages/AdminPage'));
+const AdminRolesPage = lazy(() => import('../features/main/User/pages/AdminRolesPage'));
 const UserPage = lazy(() => import('../features/main/User/pages/UserPage'));
 const UserRolesPage = lazy(() => import('../features/main/User/pages/UserRolesPage'));
 const HierarchyPage = lazy(() => import('../features/main/User/pages/HierarchyPage'));
@@ -468,6 +469,14 @@ export const router = createBrowserRouter([
                         element: (
                             <SuspenseWrapper>
                                 <AdminPage />
+                            </SuspenseWrapper>
+                        ),
+                    },
+                    {
+                        path: "role/admin-roles",
+                        element: (
+                            <SuspenseWrapper>
+                                <AdminRolesPage />
                             </SuspenseWrapper>
                         ),
                     },

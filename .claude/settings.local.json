@@ -7,7 +7,12 @@
       "mcp__ide__getDiagnostics",
       "Bash(npm run lint)",
       "Bash(npx eslint:*)",
-      "Bash(npx tsc:*)"
+      "Bash(npx tsc:*)",
+      "Bash(node:*)",
+      "Bash(curl http://localhost:5173 -s -o /dev/null -w \"%{http_code}\")",
+      "Bash(npm run lint:*)",
+      "Bash(test -f \"c:\\Users\\Siti Aisyah\\Documents\\PDT\\pm-v2-frontend-pdt\\src\\components\\ui\\sidebar-hooks.tsx\")",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []

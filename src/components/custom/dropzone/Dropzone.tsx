@@ -14,7 +14,6 @@ const Dropzone: React.FC<DropzoneProps> = ({
     maxFiles = 10
 }) => {
     const [hovered, setHovered] = useState(false);
-    const [fileNames, setFileNames] = useState<string[]>([]);
     const fileInputRef = useRef<HTMLInputElement | null>(null);
 
     const handleFiles = useCallback((files: FileList | null) => {
@@ -24,12 +23,16 @@ const Dropzone: React.FC<DropzoneProps> = ({
             // Limit the number of files if maxFiles is specified
             const limitedFiles = maxFiles ? fileArray.slice(0, maxFiles) : fileArray;
 
-            setFileNames(limitedFiles.map(file => file.name));
             onFilesSelected(limitedFiles);
 
             // Show warning if files were limited
             if (maxFiles && fileArray.length > maxFiles) {
                 console.warn(`Only ${maxFiles} files will be processed. ${fileArray.length - maxFiles} files were ignored.`);
+            }
+
+            // Reset the file input to allow selecting the same files again
+            if (fileInputRef.current) {
+                fileInputRef.current.value = '';
             }
         }
     }, [onFilesSelected, maxFiles]);
@@ -79,19 +82,6 @@ const Dropzone: React.FC<DropzoneProps> = ({
                     {accept === "*/*" ? "All file types" : "Supported files"} •
                     {multiple ? ` Max ${maxFiles} files` : " Single file"}
                 </p>
-                {fileNames.length > 0 && (
-                    <div className="mt-4 p-3 bg-gray-50 rounded-lg">
-                        <p className="text-sm font-medium text-gray-700 mb-2">Ready to upload:</p>
-                        <ul className="space-y-1 text-sm text-gray-600">
-                            {fileNames.map((name, idx) => (
-                                <li key={idx} className="truncate flex items-center">
-                                    <span className="mr-2">📎</span>
-                                    {name}
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                )}
             </div>
         </div>
     );
